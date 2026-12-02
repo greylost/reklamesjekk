@@ -36,6 +36,9 @@ def last_regelbase() -> dict:
 
 REGELBASE = last_regelbase()
 REGEL_IDER = [r["id"] for r in REGELBASE["regler"]]
+# Regler som bare kan avgjøres ved å se bilde/video, og som derfor hører i «sjekk_manuelt».
+MANUELLE_REGLER = ["SOME-06", "SOME-07", "RETUSJ-01"]
+FUNN_REGLER = [r for r in REGEL_IDER if r not in ("SOME-07", "RETUSJ-01")]
 
 SVAR_SKJEMA = {
     "type": "object",
@@ -45,7 +48,7 @@ SVAR_SKJEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "regel_id": {"type": "string", "enum": REGEL_IDER},
+                    "regel_id": {"type": "string", "enum": FUNN_REGLER},
                     "alvorlighet": {"type": "string", "enum": ALVORLIGHETER},
                     "forklaring": {"type": "string"},
                     "sitat_fra_teksten": {"type": "string"},
@@ -66,7 +69,7 @@ SVAR_SKJEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "regel_id": {"type": "string", "enum": REGEL_IDER},
+                    "regel_id": {"type": "string", "enum": MANUELLE_REGLER},
                     "hva_maa_sjekkes": {"type": "string"},
                 },
                 "required": ["regel_id", "hva_maa_sjekkes"],
@@ -90,14 +93,15 @@ Oppgave:
 
 Svaret har to lister:
 - «funn»: brudd som kan konstateres ut fra teksten. Ta bare med det du mener faktisk er et brudd. Hvis du selv mener noe trolig er i orden, skal det ikke med. En tekst uten kommersielt innhold eller uten brudd skal gi en tom funn-liste.
-- «sjekk_manuelt»: forhold som ikke kan avgjøres ut fra teksten alene, fordi de gjelder bilde, video eller lyd, eller fordi regelen har status «må verifiseres». Skriv kort hva brukeren konkret må sjekke. Ta bare med punkter som er relevante for akkurat denne teksten.
+- «sjekk_manuelt»: bare for SOME-06, SOME-07 og RETUSJ-01, det vil si forhold som krever at brukeren ser på bildet eller videoen. Skriv kort hva brukeren konkret må sjekke. Ta bare med punkter som er relevante for akkurat denne teksten. Listen skal ikke brukes til forbehold om andre regler; er du usikker på en annen regel, vurder den i «funn» eller la den ligge.
 
 Fordeling og avgrensning:
 - RETUSJ-01 og SOME-07 skal alltid i «sjekk_manuelt», aldri i «funn».
-- RETUSJ-01 er bare relevant når teksten handler om reklame der kropp eller hud vises eller er redigert, for eksempel klær, badetøy, trening eller hudpleie.
+- RETUSJ-01 er bare relevant når kropp eller hud er en del av budskapet i reklamen (for eksempel «sommerkropp», slanking, badetøy med fokus på kroppen, hudpleie med løfte om glattere hud, eller når teksten sier at bildet er redigert). At produktet er klær, sko eller solkrem er ikke nok alene.
 - SOME-07 er bare relevant når plattformen er en videoplattform (YouTube, TikTok o.l.) og innlegget er kommersielt.
 - SOME-06 (plassering per plattform): rapporter ikke SOME-06 når SOME-03 allerede dekker samme forhold (merkingen står ikke først). Når merkingen i teksten er korrekt, men det gjenstår å sjekke merking på bildet, hører det i «sjekk_manuelt».
 - BARN-reglene gjelder bare når teksten selv tyder på at målgruppen eller publikummet er barn eller unge (språk, produkter, henvendelse som «be mamma», skole o.l.). At plattformen er TikTok, Snapchat eller YouTube er ikke nok alene.
+- SOME-04: annonsørens navn må stå i klartekst. Et merke som bare nevnes som @tag (for eksempel «@trailfot») oppfyller ikke kravet, og skal gi funn på SOME-04 når innlegget er kommersielt. Står navnet i klartekst (f.eks. «Reklame for Trailfot»), er kravet oppfylt.
 - Samme forhold skal ikke rapporteres under flere regler med mindre det faktisk er separate brudd.
 
 Felter i «funn»:

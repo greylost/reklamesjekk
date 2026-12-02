@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reklamesjekk – sjekk annonsen din gratis</title>
+<meta name="description" content="Lim inn reklameteksten din og få en rask, veiledende sjekk mot norske regler for reklamemerking, alkohol, pengespill, kosttilskudd, abonnement og markedsføring mot barn.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="topp">
+  <div class="bredde">
+    <p class="merke">Reklamesjekk</p>
+  </div>
+</header>
+
+<main class="bredde">
+  <section class="intro">
+    <h1>Er annonsen din innenfor reglene?</h1>
+    <p>Lim inn teksten til et innlegg eller en annonse. Reklamesjekk går gjennom den mot norske regler for reklamemerking i sosiale medier, alkohol, pengespill, kosttilskudd, abonnement og markedsføring mot barn, og forteller hva du bør rette.</p>
+  </section>
+
+  <form id="skjema" class="kort" novalidate>
+    <label for="tekst">Annonsetekst</label>
+    <textarea id="tekst" name="tekst" rows="8" maxlength="5000" required
+      placeholder="F.eks.: Elsker denne serumen fra @glowskin 😍 Bruk koden ANNE20 for 20 % rabatt! #samarbeid"></textarea>
+    <div class="rad-info"><span id="tegn">0</span> / 5000 tegn</div>
+
+    <label for="plattform">Hvor skal den publiseres?</label>
+    <select id="plattform" name="plattform">
+      <option value="instagram">Instagram</option>
+      <option value="tiktok">TikTok</option>
+      <option value="facebook">Facebook</option>
+      <option value="snapchat">Snapchat</option>
+      <option value="youtube">YouTube</option>
+      <option value="blogg">Blogg</option>
+      <option value="annet">Annet</option>
+    </select>
+
+    <div class="handling">
+      <button type="submit" id="knapp">Sjekk annonsen</button>
+      <span id="kvote" class="kvote" aria-live="polite"></span>
+    </div>
+    <p class="personvern-kort">Teksten sendes til Anthropic (Claude) for analyse. Vi lagrer ikke teksten. <a href="#personvern">Les mer</a></p>
+  </form>
+
+  <div id="melding" class="melding" role="alert" hidden></div>
+
+  <section id="resultat" class="resultat" hidden aria-live="polite">
+    <h2>Resultat</h2>
+    <p id="oppsummering" class="oppsummering"></p>
+    <div id="funn"></div>
+    <div id="manuelt"></div>
+    <p id="ansvar" class="ansvar"></p>
+  </section>
+
+  <section class="info" id="personvern">
+    <h2>Viktig å vite</h2>
+    <p><strong>Veiledende, ikke juridisk rådgivning.</strong> Reklamesjekk er en automatisk vurdering mot en utvalgt regelbase og kan ta feil eller overse ting. Den ser bare teksten, ikke bilder eller video. Ved tvil, kontakt Forbrukertilsynet eller en advokat.</p>
+    <h3>Personvern</h3>
+    <ul>
+      <li>Teksten du limer inn sendes til Anthropic, som leverer KI-modellen Claude, for å bli analysert. Anthropic bruker ikke slike data til å trene modellene sine.</li>
+      <li>Vi lagrer ikke teksten. Vi lagrer bare anonym bruksstatistikk: tidspunkt, tekstlengde og hvor mye analysen kostet.</li>
+      <li>For å begrense antall gratis sjekker lagrer vi en ugjenkallelig kode (hash) av IP-adressen din i 48 timer.</li>
+      <li>Serveren fører vanlige tekniske logger med IP-adresse, som slettes automatisk etter 14 dager.</li>
+      <li>Siden bruker ingen informasjonskapsler (cookies) og ingen sporing.</li>
+      <li>Ikke lim inn personopplysninger eller hemmelig informasjon.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bunn">
+  <div class="bredde">Reklamesjekk · advertising-sites.com</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

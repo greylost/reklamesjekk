@@ -75,7 +75,7 @@ def main() -> None:
         manuelt = sorted({m["regel_id"] for m in svar.get("sjekk_manuelt", [])}) if status == 200 else []
         forv = set(e["forventet"])
         treff = forv & set(funnet)
-        ekstra = sorted(set(funnet) - forv)
+        ekstra = sorted(set(funnet) - forv - set(e.get("valgfri", [])))
         uklar = e.get("uklar", False)
         if not uklar:
             forventet_tot += len(forv)

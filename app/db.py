@@ -8,8 +8,10 @@ from pathlib import Path
 
 DB_FIL = Path(__file__).resolve().parent.parent / "data" / "rs.db"
 GRATIS_PER_DOGN = int(os.environ.get("RS_GRATIS_PER_DOGN", "5"))
-# IP-er lagres som saltet hash, ikke i klartekst.
-SALT = os.environ.get("RS_IP_SALT", "reklamesjekk")
+# IP-er lagres bare som saltet hash, kun for kvoten, og slettes etter 48 timer.
+# Saltet settes i /etc/reklamesjekk/env (RS_IP_SALT); uten det brukes et tilfeldig salt per oppstart.
+SALT = os.environ.get("RS_IP_SALT") or os.urandom(16).hex()
+KVOTE_OPPBEVARING = timedelta(hours=48)
 
 
 def _kobling() -> sqlite3.Connection:
@@ -64,11 +66,14 @@ def gjenstaende(ih: str) -> int:
 
 
 def registrer_sjekk(ih: str, status: str) -> None:
+    grense = (datetime.now(timezone.utc) - KVOTE_OPPBEVARING).isoformat(timespec="seconds")
     with _kobling() as k:
         k.execute("INSERT INTO sjekker(tid, ip_hash, status) VALUES (?,?,?)", (_naa(), ih, status))
+        k.execute("DELETE FROM sjekker WHERE tid<?", (grense,))
 
 
-def logg_bruk(ih: str, bruk: dict, tegn: int) -> None:
+def logg_bruk(bruk: dict, tegn: int) -> None:
+    """Anonym bruksstatistikk: ingen IP og ingen tekst."""
     with _kobling() as k:
         k.execute(
             """INSERT INTO bruk(tid, ip_hash, modell, input_tokens, output_tokens,
@@ -76,7 +81,7 @@ def logg_bruk(ih: str, bruk: dict, tegn: int) -> None:
                VALUES (?,?,?,?,?,?,?,?,?)""",
             (
                 _naa(),
-                ih,
+                "",
                 bruk.get("modell"),
                 bruk.get("input_tokens"),
                 bruk.get("output_tokens"),

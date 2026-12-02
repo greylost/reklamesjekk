@@ -5,9 +5,13 @@
   "tekst": "Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!",
   "forventet": [
    "SOME-01",
+   "SOME-04"
+  ],
+  "manuelt": [],
+  "valgfri": [
    "SOME-03"
   ],
-  "manuelt": []
+  "merknad": "Umerket: SOME-01 kreves, SOME-03 valgfri; @tag gir SOME-04"
  },
  {
   "id": "E02-ad-samarbeid-nederst",

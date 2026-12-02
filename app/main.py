@@ -19,17 +19,28 @@ class SjekkInn(BaseModel):
     plattform: str | None = Field(default=None, max_length=50)
 
 
+class Kilde(BaseModel):
+    tittel: str
+    url: str
+
+
 class Funn(BaseModel):
     regel_id: str
     alvorlighet: str
     forklaring: str
     sitat_fra_teksten: str
     forslag_til_retting: str
+    kategori: str = ""
+    hjemmel: str = ""
+    kilder: list[Kilde] = []
 
 
 class SjekkManuelt(BaseModel):
     regel_id: str
     hva_maa_sjekkes: str
+    kategori: str = ""
+    hjemmel: str = ""
+    kilder: list[Kilde] = []
 
 
 class SjekkUt(BaseModel):
@@ -37,6 +48,22 @@ class SjekkUt(BaseModel):
     sjekk_manuelt: list[SjekkManuelt]
     oppsummering: str
     ansvarsfraskrivelse: str
+    gjenstaende: int | None = None
+
+
+REGLER = {r["id"]: r for r in motor.REGELBASE["regler"]}
+KILDER = motor.REGELBASE["kilder"]
+
+
+def berik(punkt: dict) -> dict:
+    """Legg til kategori, hjemmel og kildelenker fra regelbasen."""
+    r = REGLER.get(punkt["regel_id"], {})
+    return {
+        **punkt,
+        "kategori": r.get("kategori", ""),
+        "hjemmel": r.get("hjemmel", ""),
+        "kilder": [KILDER[k] for k in r.get("kilder", []) if k in KILDER],
+    }
 
 
 def klient_ip(req: Request) -> str:
@@ -50,6 +77,12 @@ def klient_ip(req: Request) -> str:
 def er_lokal_direkte(req: Request) -> bool:
     """Kall rett mot 127.0.0.1:8100 uten Apache (Apache setter alltid X-Forwarded-For). Brukes av eval."""
     return "x-forwarded-for" not in req.headers and req.client is not None and req.client.host == "127.0.0.1"
+
+
+@app.get("/api/kvote")
+def kvote(req: Request):
+    ih = db.ip_hash(klient_ip(req))
+    return {"gjenstaende": db.gjenstaende(ih), "totalt": db.GRATIS_PER_DOGN}
 
 
 @app.get("/api/helse")
@@ -82,6 +115,10 @@ def sjekk(inn: SjekkInn, req: Request):
     except anthropic.APIConnectionError:
         raise HTTPException(503, "Fikk ikke kontakt med analysetjenesten. Prøv igjen.")
 
-    db.logg_bruk(ih, bruk, len(inn.tekst))
+    # Teksten lagres ikke. Bare tokenbruk og tekstlengde logges, uten IP.
+    db.logg_bruk(bruk, len(inn.tekst))
     db.registrer_sjekk(ih, "ok")
+    resultat["funn"] = [berik(f) for f in resultat.get("funn", [])]
+    resultat["sjekk_manuelt"] = [berik(m) for m in resultat.get("sjekk_manuelt", [])]
+    resultat["gjenstaende"] = None if er_lokal_direkte(req) else db.gjenstaende(ih)
     return resultat

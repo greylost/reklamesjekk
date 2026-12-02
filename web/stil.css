@@ -1,0 +1,134 @@
+:root {
+  --bg: #f7f7f5;
+  --flate: #ffffff;
+  --tekst: #1c1d1f;
+  --dempet: #5d6066;
+  --kant: #dcdde0;
+  --aksent: #1f5fd1;
+  --aksent-tekst: #ffffff;
+  --kritisk: #b3261e;
+  --kritisk-bg: #fbe9e7;
+  --hoy: #b45309;
+  --hoy-bg: #fdf0e1;
+  --middels: #8a6d00;
+  --middels-bg: #fbf5dc;
+  --lav: #3f6212;
+  --lav-bg: #eef5e3;
+  --ok: #1e7a46;
+  --ok-bg: #e5f4ea;
+  --info-bg: #eef2fb;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131416;
+    --flate: #1c1e21;
+    --tekst: #e8e9eb;
+    --dempet: #a3a6ad;
+    --kant: #33363b;
+    --aksent: #7aa7ff;
+    --aksent-tekst: #0e1320;
+    --kritisk: #ff8a80;
+    --kritisk-bg: #3a1c1a;
+    --hoy: #ffb870;
+    --hoy-bg: #3a2a17;
+    --middels: #e8cf6a;
+    --middels-bg: #353016;
+    --lav: #a9d67a;
+    --lav-bg: #243016;
+    --ok: #7bd69f;
+    --ok-bg: #18301f;
+    --info-bg: #1b2333;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--tekst);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.bredde { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+a { color: var(--aksent); }
+.topp { border-bottom: 1px solid var(--kant); background: var(--flate); }
+.merke { margin: 0; padding: 14px 0; font-weight: 700; letter-spacing: .01em; }
+h1 { font-size: clamp(1.6rem, 4.5vw, 2.2rem); line-height: 1.2; margin: 32px 0 12px; }
+h2 { font-size: 1.3rem; margin: 0 0 12px; }
+h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+.intro p { color: var(--dempet); margin: 0 0 24px; }
+.kort, .resultat, .info {
+  background: var(--flate);
+  border: 1px solid var(--kant);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+label { display: block; font-weight: 600; margin: 0 0 6px; }
+textarea, select {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--kant);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+textarea { resize: vertical; min-height: 160px; }
+select { margin-bottom: 16px; }
+textarea:focus, select:focus, button:focus-visible { outline: 2px solid var(--aksent); outline-offset: 1px; }
+.rad-info { text-align: right; font-size: .85rem; color: var(--dempet); margin: 4px 0 14px; }
+.handling { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+button {
+  font: inherit;
+  font-weight: 600;
+  background: var(--aksent);
+  color: var(--aksent-tekst);
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 22px;
+  cursor: pointer;
+}
+button[disabled] { opacity: .6; cursor: progress; }
+.kvote { font-size: .9rem; color: var(--dempet); }
+.personvern-kort { font-size: .85rem; color: var(--dempet); margin: 14px 0 0; }
+.melding {
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  background: var(--hoy-bg);
+  color: var(--tekst);
+  border: 1px solid var(--kant);
+}
+.oppsummering { font-size: 1.05rem; margin: 0 0 16px; }
+.gruppe { margin: 18px 0 0; }
+.gruppe-tittel { font-size: .95rem; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
+.punkt {
+  border: 1px solid var(--kant);
+  border-left-width: 5px;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 0 0 10px;
+}
+.punkt h4 { margin: 0 0 6px; font-size: 1rem; }
+.punkt p { margin: 6px 0; }
+.punkt .etikett { font-size: .8rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; margin-right: 6px; }
+.punkt blockquote {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--kant);
+  color: var(--dempet);
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+.punkt .forslag { background: var(--ok-bg); padding: 8px 10px; border-radius: 6px; }
+.punkt .hjemmel { font-size: .85rem; color: var(--dempet); }
+.kritisk { border-left-color: var(--kritisk); } .kritisk .etikett { background: var(--kritisk-bg); color: var(--kritisk); }
+.hoy { border-left-color: var(--hoy); } .hoy .etikett { background: var(--hoy-bg); color: var(--hoy); }
+.middels { border-left-color: var(--middels); } .middels .etikett { background: var(--middels-bg); color: var(--middels); }
+.lav { border-left-color: var(--lav); } .lav .etikett { background: var(--lav-bg); color: var(--lav); }
+.manuell { border-left-color: var(--aksent); background: var(--info-bg); }
+.ingen-funn { background: var(--ok-bg); color: var(--ok); border-radius: 8px; padding: 12px 14px; font-weight: 600; }
+.ansvar { font-size: .85rem; color: var(--dempet); margin: 18px 0 0; }
+.info ul { padding-left: 20px; margin: 0; }
+.info li { margin: 4px 0; }
+.bunn { color: var(--dempet); font-size: .85rem; padding: 20px 0 40px; }
