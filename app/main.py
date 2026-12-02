@@ -41,6 +41,11 @@ def klient_ip(req: Request) -> str:
     return req.client.host if req.client else "ukjent"
 
 
+def er_lokal_direkte(req: Request) -> bool:
+    """Kall rett mot 127.0.0.1:8100 uten Apache (Apache setter alltid X-Forwarded-For). Brukes av eval."""
+    return "x-forwarded-for" not in req.headers and req.client is not None and req.client.host == "127.0.0.1"
+
+
 @app.get("/api/helse")
 def helse():
     return {"ok": True, "regler": len(motor.REGELBASE["regler"])}
@@ -50,7 +55,7 @@ def helse():
 def sjekk(inn: SjekkInn, req: Request):
     ih = db.ip_hash(klient_ip(req))
 
-    if db.gjenstaende(ih) <= 0:
+    if not er_lokal_direkte(req) and db.gjenstaende(ih) <= 0:
         raise HTTPException(
             429, f"Du har brukt opp {db.GRATIS_PER_DOGN} gratis sjekker det siste døgnet. Prøv igjen senere."
         )
