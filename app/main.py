@@ -27,8 +27,14 @@ class Funn(BaseModel):
     forslag_til_retting: str
 
 
+class SjekkManuelt(BaseModel):
+    regel_id: str
+    hva_maa_sjekkes: str
+
+
 class SjekkUt(BaseModel):
     funn: list[Funn]
+    sjekk_manuelt: list[SjekkManuelt]
     oppsummering: str
     ansvarsfraskrivelse: str
 

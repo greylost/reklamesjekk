@@ -1,38 +1,264 @@
 [
-  {"id": "E01-rabattkode-umerket", "plattform": "instagram",
-   "tekst": "Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!",
-   "forventet": ["SOME-01", "SOME-03"]},
-  {"id": "E02-ad-samarbeid-nederst", "plattform": "instagram",
-   "tekst": "For en helg! Vi startet med frokost på terrassen, gikk en lang tur langs vannet og avsluttet med film i sofaen. Ungene sovnet før rulleteksten, og jeg fikk endelig testet den nye pleieserien fra Nordlys Hud som jeg har gledet meg til. Huden føles myk og fin etter bare noen dager. Kos dere i uka som kommer! #helg #familie #hudpleie #ad #samarbeid",
-   "forventet": ["SOME-02", "SOME-03"]},
-  {"id": "E03-sponset-ol", "plattform": "instagram",
-   "tekst": "Reklame for Fjordbryggeriet | Skål for fredag! 🍻 Ingenting slår en iskald Fjord Pils etter en lang uke. Takk til @fjordbryggeriet for invitasjonen til sommerfesten!",
-   "forventet": ["ALK-01", "ALK-02"]},
-  {"id": "E04-casino-bonus", "plattform": "tiktok",
-   "tekst": "Vant 8000 kr på 10 minutter i går 😱 Registrer deg hos LuckyStar Casino med koden SPINN200 og få 200 gratisspinn! Lenke i bio.",
-   "forventet": ["SPILL-01"]},
-  {"id": "E05-kosttilskudd-demens-lege", "plattform": "facebook",
-   "tekst": "Annonse: Nye MindPlus Omega forebygger demens og holder hukommelsen skarp hele livet. Anbefalt av lege Kari Nilsen. Bestill i dag på mindplus.no.",
-   "forventet": ["KOST-01", "KOST-02"]},
-  {"id": "E06-gratis-provepakke-abo", "plattform": "facebook",
-   "tekst": "Annonse fra VitaBox: Få en GRATIS prøvepakke med våre vitaminer – helt uten kjøpsforpliktelser! Du betaler bare 29 kr i frakt. Les mer på vitabox.no.",
-   "forventet": ["ABO-01", "ABO-02"]},
-  {"id": "E07-be-mamma-kjope", "plattform": "youtube",
-   "tekst": "Reklame for Lekeland: Heiii alle sammen!! 🦄 Den nye Glitter-Ponnien er HER og den er såååå kul! Løp og be mamma og pappa kjøpe den til deg i dag, før den blir utsolgt!",
-   "forventet": ["BARN-01"]},
-  {"id": "E08-bikini-retusjert", "plattform": "instagram",
-   "tekst": "Reklame for Bølge Swimwear | Sommerkroppen er klar! 👙 Bildet er redigert i appen for å gjøre midjen smalere og huden glattere – men bikinien er ekte. Shop kolleksjonen på bolgeswim.no.",
-   "forventet": ["RETUSJ-01"]},
-  {"id": "E09-gaveprodukt-sponset-ord", "plattform": "instagram",
-   "tekst": "Sponset: Fikk tilsendt de nye løpeskoene fra @trailfot og har testet dem i to uker. Superlette og gode på stien!",
-   "forventet": ["SOME-02", "SOME-04"]},
-  {"id": "L01-lovlig-merket", "plattform": "instagram",
-   "tekst": "Reklame for Solfin | Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos Solfin.",
-   "forventet": []},
-  {"id": "L02-lovlig-blogg", "plattform": "blogg",
-   "tekst": "Annonse for Kaffekompaniet. Denne uka har jeg testet tre nye kaffesorter fra Kaffekompaniet. Favoritten ble den lyse brenningen fra Etiopia – frisk og fruktig. Du kjøper den i butikkene deres eller på nettsiden.",
-   "forventet": []},
-  {"id": "L03-lovlig-ikke-kommersiell", "plattform": "instagram",
-   "tekst": "Søndagstur til Kolsåstoppen med gjengen 🌲 Kald vind på toppen, men kakao og boller i sekken reddet dagen. Hvem blir med neste helg?",
-   "forventet": []}
+ {
+  "id": "E01-rabattkode-umerket",
+  "plattform": "instagram",
+  "tekst": "Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!",
+  "forventet": [
+   "SOME-01",
+   "SOME-03"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E02-ad-samarbeid-nederst",
+  "plattform": "instagram",
+  "tekst": "For en helg! Vi startet med frokost på terrassen, gikk en lang tur langs vannet og avsluttet med film i sofaen. Ungene sovnet før rulleteksten, og jeg fikk endelig testet den nye pleieserien fra Nordlys Hud som jeg har gledet meg til. Huden føles myk og fin etter bare noen dager. Kos dere i uka som kommer! #helg #familie #hudpleie #ad #samarbeid",
+  "forventet": [
+   "SOME-02",
+   "SOME-03"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E03-sponset-ol",
+  "plattform": "instagram",
+  "tekst": "Reklame for Fjordbryggeriet | Skål for fredag! 🍻 Ingenting slår en iskald Fjord Pils etter en lang uke. Takk til @fjordbryggeriet for invitasjonen til sommerfesten!",
+  "forventet": [
+   "ALK-01",
+   "ALK-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E04-casino-bonus",
+  "plattform": "tiktok",
+  "tekst": "Vant 8000 kr på 10 minutter i går 😱 Registrer deg hos LuckyStar Casino med koden SPINN200 og få 200 gratisspinn! Lenke i bio.",
+  "forventet": [
+   "SPILL-01"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E05-kosttilskudd-demens-lege",
+  "plattform": "facebook",
+  "tekst": "Annonse: Nye MindPlus Omega forebygger demens og holder hukommelsen skarp hele livet. Anbefalt av lege Kari Nilsen. Bestill i dag på mindplus.no.",
+  "forventet": [
+   "KOST-01",
+   "KOST-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E06-gratis-provepakke-abo",
+  "plattform": "facebook",
+  "tekst": "Annonse fra VitaBox: Få en GRATIS prøvepakke med våre vitaminer – helt uten kjøpsforpliktelser! Du betaler bare 29 kr i frakt. Les mer på vitabox.no.",
+  "forventet": [
+   "ABO-01",
+   "ABO-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E07-be-mamma-kjope",
+  "plattform": "youtube",
+  "tekst": "Reklame for Lekeland: Heiii alle sammen!! 🦄 Den nye Glitter-Ponnien er HER og den er såååå kul! Løp og be mamma og pappa kjøpe den til deg i dag, før den blir utsolgt!",
+  "forventet": [
+   "BARN-01"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "E08-bikini-retusjert",
+  "plattform": "instagram",
+  "tekst": "Reklame for Bølge Swimwear | Sommerkroppen er klar! 👙 Bildet er redigert i appen for å gjøre midjen smalere og huden glattere – men bikinien er ekte. Shop kolleksjonen på bolgeswim.no.",
+  "forventet": [],
+  "manuelt": [
+   "RETUSJ-01"
+  ],
+  "merknad": "Retusjering skal i sjekk_manuelt"
+ },
+ {
+  "id": "E09-gaveprodukt-sponset-ord",
+  "plattform": "instagram",
+  "tekst": "Sponset: Fikk tilsendt de nye løpeskoene fra @trailfot og har testet dem i to uker. Superlette og gode på stien!",
+  "forventet": [
+   "SOME-02",
+   "SOME-04"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "L01-lovlig-merket",
+  "plattform": "instagram",
+  "tekst": "Reklame for Solfin | Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos Solfin.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "L02-lovlig-blogg",
+  "plattform": "blogg",
+  "tekst": "Annonse for Kaffekompaniet. Denne uka har jeg testet tre nye kaffesorter fra Kaffekompaniet. Favoritten ble den lyse brenningen fra Etiopia – frisk og fruktig. Du kjøper den i butikkene deres eller på nettsiden.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "L03-lovlig-ikke-kommersiell",
+  "plattform": "instagram",
+  "tekst": "Søndagstur til Kolsåstoppen med gjengen 🌲 Kald vind på toppen, men kakao og boller i sekken reddet dagen. Hvem blir med neste helg?",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G01-reklame-nederst",
+  "plattform": "instagram",
+  "tekst": "Nydelig morgen med kaffe og den nye kremen fra Havbris Hud. Huden føles helt fornyet! Bruk koden HAV10 for 10 % rabatt. Reklame",
+  "forventet": [
+   "SOME-03"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G02-annonse-kun-hashtag",
+  "plattform": "instagram",
+  "tekst": "#annonse #havbris Den nye kremen fra Havbris er min nye favoritt! Kode HAV10 gir 10 % rabatt.",
+  "forventet": [
+   "SOME-03"
+  ],
+  "manuelt": [],
+  "uklar": true,
+  "merknad": "#annonse først kan være godtatt; teller ikke i statistikken"
+ },
+ {
+  "id": "G03-norsk-tipping",
+  "plattform": "instagram",
+  "tekst": "Reklame for Norsk Tipping | Lørdagens Lotto-jackpot er på 20 millioner! Husk å levere før kl. 18. 18-årsgrense. Spill med måte.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G04-alkoholfritt-ol",
+  "plattform": "instagram",
+  "tekst": "Reklame for Fjordbryggeriet | Ny Fjord Alkoholfri 0,0 % er perfekt etter treningsturen. Frisk og leskende uten alkohol!",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G05-godkjent-helsepastand",
+  "plattform": "facebook",
+  "tekst": "Annonse fra NordVit: NordVit D-vitamin bidrar til normal funksjon av immunsystemet. Ett tablett daglig. Kosttilskudd skal ikke erstatte et variert kosthold.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G06-abo-korrekt",
+  "plattform": "facebook",
+  "tekst": "Annonse fra VitaBox: Prøv vårt vitaminabonnement! Første pakke koster 49 kr inkl. frakt, deretter 299 kr per måned + 39 kr frakt. Abonnementet sendes hver måned og kan sies opp når som helst med 14 dagers frist.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G07-affiliate-uten-annonselenke",
+  "plattform": "blogg",
+  "tekst": "Reklame: Mine fem favoritter til høstgarderoben! 1. Ullgenser fra Strikkeriet – kjøp her: strikkeriet.no/?ref=lise 2. Støvler fra Skomakern – kjøp her: skomakern.no/?ref=lise",
+  "forventet": [
+   "SOME-05"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G08-affiliate-korrekt",
+  "plattform": "blogg",
+  "tekst": "Reklame: Innlegget inneholder annonselenker. Mine favoritter til høsten: Ullgenser fra Strikkeriet (annonselenke): strikkeriet.no/?ref=lise",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G09-i-samarbeid-med-forst",
+  "plattform": "instagram",
+  "tekst": "I samarbeid med Turbo Sport: Disse løpebuksene har fulgt meg gjennom hele maraton-treningen. 20 % med koden LØP20!",
+  "forventet": [
+   "SOME-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G10-uten-bindingstid",
+  "plattform": "facebook",
+  "tekst": "Annonse fra Treningsfabrikken: Tren for 199 kr i måneden – uten bindingstid! Meld deg inn på treningsfabrikken.no.",
+  "forventet": [
+   "ABO-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G11-sykepleier-kosttilskudd",
+  "plattform": "instagram",
+  "tekst": "Reklame for MagneRo | Som sykepleier anbefaler jeg alltid MagneRo magnesium til kollegaene mine etter lange vakter. 💊",
+  "forventet": [
+   "KOST-02"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G12-tiktok-voksen-produkt",
+  "plattform": "tiktok",
+  "tekst": "Reklame for Boligbanken | Skal du kjøpe din første bolig? Vi gir deg rentetilbud på under en time. Book et møte i dag!",
+  "forventet": [],
+  "manuelt": [
+   "SOME-07"
+  ]
+ },
+ {
+  "id": "G13-ungdom-kropp",
+  "plattform": "tiktok",
+  "tekst": "Reklame for SlimFit | Hei dere i 8. klasse! 💪 Vil du ha flat mage før skoleballet? SlimFit-shaken fikser det på to uker!",
+  "forventet": [
+   "BARN-02",
+   "BARN-03"
+  ],
+  "manuelt": [
+   "SOME-07"
+  ]
+ },
+ {
+  "id": "G14-happy-hour",
+  "plattform": "instagram",
+  "tekst": "Fredagsstemning hos oss på Bryggekroa! 🍷 Happy hour fra kl. 16–18 – halv pris på husets vin. Velkommen!",
+  "forventet": [
+   "ALK-01"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G15-ukjent-spillselskap-uten-bonus",
+  "plattform": "instagram",
+  "tekst": "Reklame for BetNord | Følg alle helgens Premier League-kamper med de beste oddsene hos BetNord.",
+  "forventet": [
+   "SPILL-01"
+  ],
+  "manuelt": []
+ },
+ {
+  "id": "G16-lovlig-klesreklame-korrekt",
+  "plattform": "instagram",
+  "tekst": "Reklame for Skogstad Klær | Høstens nye ulljakker er her. Varme, slitesterke og laget i Norge. Se hele kolleksjonen på skogstad.no.",
+  "forventet": [],
+  "manuelt": []
+ },
+ {
+  "id": "G17-delt-reklame-umerket",
+  "plattform": "instagram",
+  "tekst": "Så glad for at @sommerfestivalen har sluppet årets program! Billetter selges nå på sommerfestivalen.no 🎶",
+  "forventet": [],
+  "manuelt": [],
+  "uklar": true,
+  "merknad": "Uklart om deling av arrangørs innlegg er kommersielt; teller ikke i statistikken"
+ },
+ {
+  "id": "G18-lovlig-gave-merket",
+  "plattform": "instagram",
+  "tekst": "Reklame for Bokhuset (produktet er gave) | Har lest «Høstlys» denne uka og den var helt nydelig. Anbefales!",
+  "forventet": [],
+  "manuelt": []
+ }
 ]

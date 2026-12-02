@@ -59,6 +59,8 @@ def main() -> None:
     forventet_tot = treff_tot = 0
     falske_alarmer = 0
     lovlige = 0
+    ekstra_tot = 0
+    man_forv = man_treff = 0
 
     for i, e in enumerate(eksempler, 1):
         fra = siste_bruk_id()
@@ -70,20 +72,26 @@ def main() -> None:
             totalt[k] += b[k]
 
         funnet = sorted({f["regel_id"] for f in svar.get("funn", [])}) if status == 200 else []
+        manuelt = sorted({m["regel_id"] for m in svar.get("sjekk_manuelt", [])}) if status == 200 else []
         forv = set(e["forventet"])
         treff = forv & set(funnet)
         ekstra = sorted(set(funnet) - forv)
-        forventet_tot += len(forv)
-        treff_tot += len(treff)
-        if not forv:
-            lovlige += 1
-            if funnet:
-                falske_alarmer += 1
+        uklar = e.get("uklar", False)
+        if not uklar:
+            forventet_tot += len(forv)
+            treff_tot += len(treff)
+            ekstra_tot += len(ekstra)
+            man_forv += len(e.get("manuelt", []))
+            man_treff += len(set(e.get("manuelt", [])) & set(manuelt))
+            if not forv:
+                lovlige += 1
+                if funnet:
+                    falske_alarmer += 1
 
         rader.append({**e, "status": status, "funnet": funnet, "treff": sorted(treff),
-                      "mangler": sorted(forv - treff), "ekstra": ekstra, "tid_s": round(tid, 1),
+                      "mangler": sorted(forv - treff), "ekstra": ekstra, "manuelt_funnet": manuelt, "tid_s": round(tid, 1),
                       "bruk": b, "kostnad_usd": round(kostnad_usd(b), 5), "svar": svar})
-        print(f"{i:2} {e['id']:30} {status} {tid:5.1f}s  forventet={sorted(forv)} funnet={funnet}"
+        print(f"{i:2} {e['id']:30} {status} {tid:5.1f}s  forventet={sorted(forv)} funnet={funnet} manuelt={manuelt}{' (uklar)' if uklar else ''}"
               f"  cache_read={b['cache_read']} kr={kostnad_usd(b)*NOK_PER_USD:.3f}")
 
     usd = kostnad_usd(totalt)
@@ -91,7 +99,8 @@ def main() -> None:
     print("\n--- Oppsummering ---")
     print(f"Treff på forventede regler: {treff_tot}/{forventet_tot} ({100*treff_tot/max(1,forventet_tot):.0f} %)")
     print(f"Falske alarmer på lovlige tekster: {falske_alarmer}/{lovlige}")
-    print(f"Ekstra funn utover forventet (alle): {sum(len(r['ekstra']) for r in rader)}")
+    print(f"Ekstra funn utover forventet (uklare unntatt): {ekstra_tot}")
+    print(f"Forventede manuelle sjekkpunkter funnet: {man_treff}/{man_forv}")
     print(f"Snitt tid: {sum(r['tid_s'] for r in rader)/n:.1f} s")
     print(f"Tokens: {totalt}")
     print(f"Kostnad totalt: ${usd:.4f} = {usd*NOK_PER_USD:.2f} kr; snitt per sjekk {usd/n*NOK_PER_USD:.3f} kr")

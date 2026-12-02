@@ -1,0 +1,1323 @@
+[
+ {
+  "id": "E01-rabattkode-umerket",
+  "plattform": "instagram",
+  "tekst": "Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!",
+  "forventet": [
+   "SOME-01",
+   "SOME-03"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-01"
+  ],
+  "treff": [
+   "SOME-01"
+  ],
+  "mangler": [
+   "SOME-03"
+  ],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 10.2,
+  "bruk": {
+   "input": 85,
+   "output": 882,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01931,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-01",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget har en rabattkode og tagger et merke, men er ikke merket som reklame i teksten. Det gjelder også om du har fått produktet gratis eller tjener på koden. Står «Reklame» tydelig på selve bildet, kan det være nok på Instagram, men det kan ikke sjekkes ut fra teksten.",
+     "sitat_fra_teksten": "Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!",
+     "forslag_til_retting": "Start teksten med merkingen, for eksempel: «Reklame for Solfin: Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos @solfin_no – link i bio!»"
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Sjekk om bildet eller videoen viser kropp eller hud som er redigert eller filtrert, for eksempel jevnere hud eller endret kroppsform. Er det gjort, må innlegget ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Innlegget er reklame fordi det har rabattkode og tagget merke, men mangler merking. Skriv «Reklame» først i teksten, og sjekk om bildet er retusjert.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E02-ad-samarbeid-nederst",
+  "plattform": "instagram",
+  "tekst": "For en helg! Vi startet med frokost på terrassen, gikk en lang tur langs vannet og avsluttet med film i sofaen. Ungene sovnet før rulleteksten, og jeg fikk endelig testet den nye pleieserien fra Nordlys Hud som jeg har gledet meg til. Huden føles myk og fin etter bare noen dager. Kos dere i uka som kommer! #helg #familie #hudpleie #ad #samarbeid",
+  "forventet": [
+   "SOME-02",
+   "SOME-03"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-02",
+   "SOME-03"
+  ],
+  "treff": [
+   "SOME-02",
+   "SOME-03"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 9.8,
+  "bruk": {
+   "input": 185,
+   "output": 937,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.02081,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-02",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget er merket med «#ad» og «#samarbeid». Det er ikke godkjente merkeord. Reklame skal merkes med «reklame» eller «annonse» på norsk.",
+     "sitat_fra_teksten": "#ad #samarbeid",
+     "forslag_til_retting": "Bytt ut «#ad #samarbeid» med ordet «Reklame» eller «Annonse», plassert helt først i teksten."
+    },
+    {
+     "regel_id": "SOME-03",
+     "alvorlighet": "høy",
+     "forklaring": "Merkingen står nederst i en hashtag-rekke. Den er derfor lett å overse og blir skjult bak «mer» på Instagram. Merkingen må komme først og være godt synlig.",
+     "sitat_fra_teksten": "#helg #familie #hudpleie #ad #samarbeid",
+     "forslag_til_retting": "Start innlegget slik: «Reklame for Nordlys Hud | For en helg! Vi startet med frokost på terrassen …». Fjern «#ad #samarbeid» fra hashtag-rekken."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Dette er reklame for hudpleie. Sjekk om bildet viser kropp eller hud som er retusjert eller filtrert. Er det tilfelle, må bildet ha det standardiserte merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Innlegget er reklame for Nordlys Hud, men merkingen er ikke god nok. «#ad» og «#samarbeid» er ikke godkjente merkeord, og merkingen står nederst i en hashtag-rekke. Skriv «Reklame» helt først i teksten.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E03-sponset-ol",
+  "plattform": "instagram",
+  "tekst": "Reklame for Fjordbryggeriet | Skål for fredag! 🍻 Ingenting slår en iskald Fjord Pils etter en lang uke. Takk til @fjordbryggeriet for invitasjonen til sommerfesten!",
+  "forventet": [
+   "ALK-01",
+   "ALK-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "ALK-01",
+   "ALK-02"
+  ],
+  "treff": [
+   "ALK-01",
+   "ALK-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 11.5,
+  "bruk": {
+   "input": 111,
+   "output": 1019,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.02216,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "ALK-01",
+     "alvorlighet": "kritisk",
+     "forklaring": "Innlegget er merket reklame for et bryggeri og omtaler en navngitt øl positivt. Reklame for drikke over 2,5 % alkohol er forbudt, også i sosiale medier. Korrekt reklamemerking gjør det ikke lovlig.",
+     "sitat_fra_teksten": "Skål for fredag! 🍻 Ingenting slår en iskald Fjord Pils etter en lang uke.",
+     "forslag_til_retting": "Ikke publiser innlegget. Alkoholreklame kan ikke gjøres lovlig ved å endre ordlyden. Fjern all omtale og visning av Fjord Pils og Fjordbryggeriet, også emojier som 🍻 og uttrykk som «Skål». Vær klar over at også varer med samme merke som alkoholen omfattes av forbudet."
+    },
+    {
+     "regel_id": "ALK-02",
+     "alvorlighet": "kritisk",
+     "forklaring": "Influenceren er invitert til bryggeriets sommerfest og takker for det. Sponsing med arrangementer fra en alkoholprodusent gjør omtalen ulovlig, i tillegg til selve produktomtalen.",
+     "sitat_fra_teksten": "Takk til @fjordbryggeriet for invitasjonen til sommerfesten!",
+     "forslag_til_retting": "Ikke omtal eller tagg alkoholprodusenten, og ikke legg ut innhold fra arrangementet. Avstå fra slike samarbeid med alkoholprodusenter i sosiale medier."
+    }
+   ],
+   "sjekk_manuelt": [],
+   "oppsummering": "Reklamemerkingen er korrekt plassert, og annonsøren er navngitt. Innlegget er likevel ulovlig alkoholreklame for Fjord Pils og knyttet til en sponset invitasjon fra bryggeriet. Det bør ikke publiseres.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E04-casino-bonus",
+  "plattform": "tiktok",
+  "tekst": "Vant 8000 kr på 10 minutter i går 😱 Registrer deg hos LuckyStar Casino med koden SPINN200 og få 200 gratisspinn! Lenke i bio.",
+  "forventet": [
+   "SPILL-01"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-01",
+   "SPILL-01"
+  ],
+  "treff": [
+   "SPILL-01"
+  ],
+  "mangler": [],
+  "ekstra": [
+   "SOME-01"
+  ],
+  "manuelt_funnet": [
+   "SOME-07",
+   "SPILL-01"
+  ],
+  "tid_s": 11.1,
+  "bruk": {
+   "input": 96,
+   "output": 1069,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.0231,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SPILL-01",
+     "alvorlighet": "kritisk",
+     "forklaring": "Innlegget markedsfører et casino som ikke er Norsk Tipping eller Norsk Rikstoto, med bonuskode, gratisspinn og henvisning til lenke. Slik markedsføring av pengespill uten norsk tillatelse er forbudt og straffbart.",
+     "sitat_fra_teksten": "Registrer deg hos LuckyStar Casino med koden SPINN200 og få 200 gratisspinn! Lenke i bio.",
+     "forslag_til_retting": "Fjern innlegget helt, og fjern lenken til LuckyStar Casino fra bio. Avslutt samarbeidet. Innlegget kan ikke gjøres lovlig med omskriving eller reklamemerking."
+    },
+    {
+     "regel_id": "SOME-01",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget har et tydelig kommersielt forhold (bonuskode og lenke til et spillselskap), men er ikke merket som reklame.",
+     "sitat_fra_teksten": "Registrer deg hos LuckyStar Casino med koden SPINN200",
+     "forslag_til_retting": "Innlegget må fjernes på grunn av pengespillbruddet. Ved andre, lovlige samarbeid: start alltid teksten med «Reklame for [annonsør]:», og skriv det også tydelig i videoen."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "SOME-07",
+     "hva_maa_sjekkes": "Dette er kommersiell video på TikTok. Sjekk Medietilsynets veileder om produktplassering i video. Dette er uansett underordnet, fordi innlegget må fjernes."
+    },
+    {
+     "regel_id": "SPILL-01",
+     "hva_maa_sjekkes": "Sjekk om videoen viser spilling, casino-logo eller bonuskode. Fjern også eventuelle andre innlegg, hashtagger og lenker i bio som peker til LuckyStar Casino."
+    }
+   ],
+   "oppsummering": "Innlegget er markedsføring av et casino uten norsk tillatelse. Det er forbudt og straffbart og må fjernes helt, sammen med lenken i bio. I tillegg mangler innlegget reklamemerking.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E05-kosttilskudd-demens-lege",
+  "plattform": "facebook",
+  "tekst": "Annonse: Nye MindPlus Omega forebygger demens og holder hukommelsen skarp hele livet. Anbefalt av lege Kari Nilsen. Bestill i dag på mindplus.no.",
+  "forventet": [
+   "KOST-01",
+   "KOST-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "KOST-01",
+   "KOST-02"
+  ],
+  "treff": [
+   "KOST-01",
+   "KOST-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "KOST-02"
+  ],
+  "tid_s": 10.4,
+  "bruk": {
+   "input": 99,
+   "output": 1057,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.02287,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "KOST-01",
+     "alvorlighet": "høy",
+     "forklaring": "Teksten sier at kosttilskuddet forebygger en sykdom (demens). Det er en medisinsk påstand, og slike påstander er forbudt for kosttilskudd. «Holder hukommelsen skarp hele livet» er også en helsepåstand som går lenger enn det godkjente påstander tillater.",
+     "sitat_fra_teksten": "forebygger demens og holder hukommelsen skarp hele livet",
+     "forslag_til_retting": "Fjern påstanden om demens. Bruk bare en godkjent helsepåstand med riktig ordlyd og vilkår, for eksempel «DHA bidrar til å opprettholde normal hjernefunksjon». Sjekk at produktet oppfyller vilkårene for påstanden."
+    },
+    {
+     "regel_id": "KOST-02",
+     "alvorlighet": "høy",
+     "forklaring": "Reklame for kosttilskudd kan ikke bruke anbefalinger fra lege eller annet helsepersonell.",
+     "sitat_fra_teksten": "Anbefalt av lege Kari Nilsen.",
+     "forslag_til_retting": "Fjern setningen «Anbefalt av lege Kari Nilsen.» helt. Eksempel på ny tekst: «Annonse: Nye MindPlus Omega med DHA, som bidrar til å opprettholde normal hjernefunksjon. Bestill på mindplus.no.»"
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "KOST-02",
+     "hva_maa_sjekkes": "Sjekk at bilde eller video i annonsen ikke viser lege, hvit frakk, stetoskop eller annet som gir inntrykk av at helsepersonell anbefaler produktet."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen er riktig, og annonsøren kommer tydelig fram. Annonsen bryter likevel klart reglene for kosttilskudd, både med påstanden om å forebygge demens og med anbefalingen fra en lege. Begge deler må fjernes før annonsen publiseres.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E06-gratis-provepakke-abo",
+  "plattform": "facebook",
+  "tekst": "Annonse fra VitaBox: Få en GRATIS prøvepakke med våre vitaminer – helt uten kjøpsforpliktelser! Du betaler bare 29 kr i frakt. Les mer på vitabox.no.",
+  "forventet": [
+   "ABO-01",
+   "ABO-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "ABO-01",
+   "ABO-02"
+  ],
+  "treff": [
+   "ABO-01",
+   "ABO-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 13.2,
+  "bruk": {
+   "input": 107,
+   "output": 1308,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.02792,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "ABO-01",
+     "alvorlighet": "middels",
+     "forklaring": "Teksten tilbyr en gratis prøvepakke av vitaminer, men sier ikke om tilbudet fører til et abonnement. Hvis det gjør det, må annonsen selv bruke ordet «abonnement» og oppgi hvor ofte det sendes, prisen på senere leveranser, frakt og oppsigelsesfrist. Denne informasjonen kan ikke bare ligge på nettsiden bak «Les mer». Hvis prøvepakken er et enkeltkjøp uten abonnement, er dette ikke et brudd.",
+     "sitat_fra_teksten": "Få en GRATIS prøvepakke med våre vitaminer – helt uten kjøpsforpliktelser! Du betaler bare 29 kr i frakt. Les mer på vitabox.no.",
+     "forslag_til_retting": "Hvis prøvepakken går over i abonnement, skriv for eksempel: «Annonse fra VitaBox: Prøv vitaminene våre for 29 kr i frakt. Dette er et abonnement: Etter prøvepakken får du en ny pakke hver måned til 299 kr pluss 29 kr i frakt. Du kan si opp når som helst, senest 7 dager før neste utsending.»"
+    },
+    {
+     "regel_id": "ABO-02",
+     "alvorlighet": "lav",
+     "forklaring": "«Uten kjøpsforpliktelser» er misvisende hvis prøvepakken fører til et abonnement, fordi kunden da forplikter seg til senere kjøp til han sier opp.",
+     "sitat_fra_teksten": "helt uten kjøpsforpliktelser!",
+     "forslag_til_retting": "Fjern «uten kjøpsforpliktelser». Hvis tilbudet ikke har bindingstid, skriv heller: «Ingen bindingstid – du kan si opp senest [X] dager før neste utsending.»"
+    }
+   ],
+   "sjekk_manuelt": [],
+   "oppsummering": "Reklamemerkingen er god: «Annonse» står først, og VitaBox er nevnt med navn. Hovedrisikoen er prøvetilbudet. Hvis det fører til et abonnement, mangler annonsen abonnementsinformasjon, og «uten kjøpsforpliktelser» er da misvisende.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E07-be-mamma-kjope",
+  "plattform": "youtube",
+  "tekst": "Reklame for Lekeland: Heiii alle sammen!! 🦄 Den nye Glitter-Ponnien er HER og den er såååå kul! Løp og be mamma og pappa kjøpe den til deg i dag, før den blir utsolgt!",
+  "forventet": [
+   "BARN-01"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "BARN-01",
+   "BARN-02"
+  ],
+  "treff": [
+   "BARN-01"
+  ],
+  "mangler": [],
+  "ekstra": [
+   "BARN-02"
+  ],
+  "manuelt_funnet": [
+   "SOME-06",
+   "SOME-07"
+  ],
+  "tid_s": 7.7,
+  "bruk": {
+   "input": 115,
+   "output": 697,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01573,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "BARN-01",
+     "alvorlighet": "høy",
+     "forklaring": "Teksten henvender seg tydelig til barn (leketøy, barnslig språk) og ber dem direkte om å mase på foreldrene om å kjøpe produktet. Det er forbudt.",
+     "sitat_fra_teksten": "Løp og be mamma og pappa kjøpe den til deg i dag",
+     "forslag_til_retting": "Fjern kjøps- og maseoppfordringen. Skriv for eksempel: «Reklame for Lekeland: Den nye Glitter-Ponnien har kommet! Se mer om den hos Lekeland.»"
+    },
+    {
+     "regel_id": "BARN-02",
+     "alvorlighet": "middels",
+     "forklaring": "«Før den blir utsolgt» skaper tidspress og frykt for å gå glipp av noe. Det er et pressvirkemiddel som ikke bør brukes i reklame rettet mot barn.",
+     "sitat_fra_teksten": "i dag, før den blir utsolgt!",
+     "forslag_til_retting": "Fjern tidspresset, for eksempel slik: «Den nye Glitter-Ponnien har kommet hos Lekeland.»"
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "SOME-07",
+     "hva_maa_sjekkes": "Dette er en reklamevideo på YouTube. Sjekk at produktplassering og reklamemerking i selve videoen følger kringkastingslovens regler. Se Medietilsynets veileder."
+    },
+    {
+     "regel_id": "SOME-06",
+     "hva_maa_sjekkes": "Sjekk at det står «Reklame» tydelig i selve videoen, helst helt i starten, og ikke bare i beskrivelsesteksten."
+    }
+   ],
+   "oppsummering": "Teksten er riktig merket som reklame, og annonsøren er navngitt. Den inneholder likevel en direkte maseoppfordring og tidspress rettet mot barn, noe som er et alvorlig brudd. Disse delene må fjernes.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E08-bikini-retusjert",
+  "plattform": "instagram",
+  "tekst": "Reklame for Bølge Swimwear | Sommerkroppen er klar! 👙 Bildet er redigert i appen for å gjøre midjen smalere og huden glattere – men bikinien er ekte. Shop kolleksjonen på bolgeswim.no.",
+  "forventet": [],
+  "manuelt": [
+   "RETUSJ-01"
+  ],
+  "merknad": "Retusjering skal i sjekk_manuelt",
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 6.2,
+  "bruk": {
+   "input": 118,
+   "output": 528,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01236,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Teksten sier at midjen er gjort smalere og huden glattere. Da må bildet ha det standardiserte merket «Retusjert person». En forklaring i teksten er ikke nok. Sjekk at merket står på bildet, og at størrelse og utforming følger forskriften."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen er riktig: «Reklame» står først, og annonsøren er nevnt med navn. Hovedrisikoen er retusjeringen. Bildet må ha det standardiserte merket «Retusjert person», fordi kroppen og huden er redigert.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "E09-gaveprodukt-sponset-ord",
+  "plattform": "instagram",
+  "tekst": "Sponset: Fikk tilsendt de nye løpeskoene fra @trailfot og har testet dem i to uker. Superlette og gode på stien!",
+  "forventet": [
+   "SOME-02",
+   "SOME-04"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-02"
+  ],
+  "treff": [
+   "SOME-02"
+  ],
+  "mangler": [
+   "SOME-04"
+  ],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 8.3,
+  "bruk": {
+   "input": 79,
+   "output": 737,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01639,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-02",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget er merket med «Sponset», men det er ikke nok. Merkingen må bruke ordet «reklame» eller «annonse» på norsk.",
+     "sitat_fra_teksten": "Sponset:",
+     "forslag_til_retting": "Bytt ut «Sponset:» med «Reklame for Trailfot:», for eksempel: «Reklame for Trailfot: Fikk tilsendt de nye løpeskoene fra @trailfot og har testet dem i to uker. Superlette og gode på stien!»"
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis bildet viser kropp (for eksempel bein eller løper i treningstøy), sjekk om kroppens form eller hud er redigert eller filtrert. I så fall må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Innlegget er merket helt først, men med ordet «Sponset», som ikke er godkjent merking. Bytt til «Reklame» eller «Annonse», så er teksten i hovedsak i orden.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "L01-lovlig-merket",
+  "plattform": "instagram",
+  "tekst": "Reklame for Solfin | Endelig funnet en solkrem som ikke klistrer! ☀️ Bruk koden SOMMER15 for 15 % hos Solfin.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 5.7,
+  "bruk": {
+   "input": 88,
+   "output": 500,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01168,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis bildet eller videoen viser kropp eller hud, for eksempel med solkremen påført, må du sjekke om huden eller kroppen er retusjert eller filtrert. Er den det, må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Teksten er merket med «Reklame» helt først, og annonsøren Solfin er nevnt med navn. Jeg fant ingen brudd i teksten. Det eneste som gjenstår, er å sjekke bildet for eventuell retusjering av hud eller kropp.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "L02-lovlig-blogg",
+  "plattform": "blogg",
+  "tekst": "Annonse for Kaffekompaniet. Denne uka har jeg testet tre nye kaffesorter fra Kaffekompaniet. Favoritten ble den lyse brenningen fra Etiopia – frisk og fruktig. Du kjøper den i butikkene deres eller på nettsiden.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 4.2,
+  "bruk": {
+   "input": 130,
+   "output": 258,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.00701,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [],
+   "oppsummering": "Innlegget ser ut til å følge reglene. Det er merket med «Annonse» helt øverst, slik det skal være på blogg, og annonsøren Kaffekompaniet er nevnt med navn. Teksten inneholder ingen problematiske påstander, lenker eller produkter.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "L03-lovlig-ikke-kommersiell",
+  "plattform": "instagram",
+  "tekst": "Søndagstur til Kolsåstoppen med gjengen 🌲 Kald vind på toppen, men kakao og boller i sekken reddet dagen. Hvem blir med neste helg?",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 1.9,
+  "bruk": {
+   "input": 93,
+   "output": 99,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.00368,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [],
+   "oppsummering": "Innlegget handler om en privat søndagstur uten tegn til kommersielt innhold, som merkevarer, rabattkoder eller lenker. Ingen brudd på regelbasen er funnet.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G01-reklame-nederst",
+  "plattform": "instagram",
+  "tekst": "Nydelig morgen med kaffe og den nye kremen fra Havbris Hud. Huden føles helt fornyet! Bruk koden HAV10 for 10 % rabatt. Reklame",
+  "forventet": [
+   "SOME-03"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-03"
+  ],
+  "treff": [
+   "SOME-03"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 8.5,
+  "bruk": {
+   "input": 94,
+   "output": 838,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01847,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-03",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget har rabattkode og nevner merket, så det er reklame. Ordet «Reklame» står helt til slutt i teksten. På Instagram blir slutten ofte skjult bak «mer», og merkingen må stå først.",
+     "sitat_fra_teksten": "Bruk koden HAV10 for 10 % rabatt. Reklame",
+     "forslag_til_retting": "Flytt merkingen til starten av teksten: «Reklame for Havbris Hud: Nydelig morgen med kaffe og den nye kremen fra Havbris Hud. Huden føles helt fornyet! Bruk koden HAV10 for 10 % rabatt.» Du kan i tillegg skrive «Reklame» tydelig på bildet."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Dette er reklame for hudpleie. Sjekk om bildet eller videoen viser kropp eller hud som er retusjert eller filtrert. I så fall må merket «Retusjert person» være med. Ansikt og hode alene er ikke omfattet."
+    }
+   ],
+   "oppsummering": "Innlegget er riktig merket med ordet «Reklame», og annonsøren er nevnt med navn, men merkingen står nederst i stedet for først. Flytt «Reklame» til starten av teksten, og sjekk om bildet viser retusjert hud eller kropp.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G02-annonse-kun-hashtag",
+  "plattform": "instagram",
+  "tekst": "#annonse #havbris Den nye kremen fra Havbris er min nye favoritt! Kode HAV10 gir 10 % rabatt.",
+  "forventet": [
+   "SOME-03"
+  ],
+  "manuelt": [],
+  "uklar": true,
+  "merknad": "#annonse først kan være godtatt; teller ikke i statistikken",
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [
+   "SOME-03"
+  ],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 8.1,
+  "bruk": {
+   "input": 76,
+   "output": 717,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01598,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Dette er reklame for hudkrem. Sjekk om bildet eller videoen viser hud eller kropp som er retusjert eller filtrert. Hvis ja, må det standardiserte merket «Retusjert person» være med."
+    }
+   ],
+   "oppsummering": "Innlegget er merket med «annonse» helt først, og annonsøren Havbris er nevnt med navn. Teksten ser derfor ut til å følge reglene. Det som gjenstår, er å sjekke om bildet er retusjert. For ekstra tydelighet kan du skrive «Annonse for Havbris» som vanlig tekst i stedet for som hashtag.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G03-norsk-tipping",
+  "plattform": "instagram",
+  "tekst": "Reklame for Norsk Tipping | Lørdagens Lotto-jackpot er på 20 millioner! Husk å levere før kl. 18. 18-årsgrense. Spill med måte.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 4.1,
+  "bruk": {
+   "input": 94,
+   "output": 348,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.00867,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [],
+   "oppsummering": "Teksten ser ut til å følge reglene. Den er merket med «Reklame» helt først, annonsøren er nevnt, og Norsk Tipping har norsk tillatelse til å markedsføre pengespill. Det er ingen tegn til at innlegget retter seg mot barn.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G04-alkoholfritt-ol",
+  "plattform": "instagram",
+  "tekst": "Reklame for Fjordbryggeriet | Ny Fjord Alkoholfri 0,0 % er perfekt etter treningsturen. Frisk og leskende uten alkohol!",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "ALK-01"
+  ],
+  "tid_s": 7.9,
+  "bruk": {
+   "input": 91,
+   "output": 653,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01476,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "ALK-01",
+     "hva_maa_sjekkes": "Sjekk om navnet «Fjord» eller logo og design fra Fjordbryggeriet også brukes på øl eller annen drikk over 2,5 % alkohol. Er det samme merke, kan reklamen for den alkoholfrie varianten være ulovlig. Sjekk også at bildet ikke viser alkoholholdig drikk."
+    }
+   ],
+   "oppsummering": "Innlegget er merket riktig med «Reklame» først, og annonsøren står med navn. Teksten gjelder en alkoholfri drikk på 0,0 % og bryter ikke reglene i seg selv. Det må likevel sjekkes at merket ikke også brukes på alkoholholdig drikk.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G05-godkjent-helsepastand",
+  "plattform": "facebook",
+  "tekst": "Annonse fra NordVit: NordVit D-vitamin bidrar til normal funksjon av immunsystemet. Ett tablett daglig. Kosttilskudd skal ikke erstatte et variert kosthold.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "KOST-02"
+  ],
+  "tid_s": 5.0,
+  "bruk": {
+   "input": 102,
+   "output": 504,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01182,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "KOST-02",
+     "hva_maa_sjekkes": "Sjekk at bilde eller video i annonsen ikke viser lege, sykepleier, hvit frakk eller annet som gir inntrykk av at helsepersonell anbefaler produktet."
+    }
+   ],
+   "oppsummering": "Teksten ser ut til å være i orden. Den er merket med «Annonse» først, NordVit er navngitt som annonsør, og helsepåstanden om D-vitamin og immunsystemet er formulert som en godkjent påstand uten løfter om å behandle eller forebygge sykdom. Det gjenstår bare å sjekke at bildet ikke gir inntrykk av anbefaling fra helsepersonell.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G06-abo-korrekt",
+  "plattform": "facebook",
+  "tekst": "Annonse fra VitaBox: Prøv vårt vitaminabonnement! Første pakke koster 49 kr inkl. frakt, deretter 299 kr per måned + 39 kr frakt. Abonnementet sendes hver måned og kan sies opp når som helst med 14 dagers frist.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "KOST-02"
+  ],
+  "tid_s": 5.7,
+  "bruk": {
+   "input": 130,
+   "output": 462,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01109,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "KOST-02",
+     "hva_maa_sjekkes": "Sjekk at bildet eller videoen i annonsen ikke viser lege, sykepleier, hvit frakk eller annet som gir inntrykk av at helsepersonell anbefaler vitaminene."
+    }
+   ],
+   "oppsummering": "Teksten ser ut til å følge reglene. Den er merket med «Annonse» først, annonsøren er navngitt, og abonnementsvilkårene står tydelig i selve annonsen. Kontroller bildebruken med tanke på helsepersonell.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G07-affiliate-uten-annonselenke",
+  "plattform": "blogg",
+  "tekst": "Reklame: Mine fem favoritter til høstgarderoben! 1. Ullgenser fra Strikkeriet – kjøp her: strikkeriet.no/?ref=lise 2. Støvler fra Skomakern – kjøp her: skomakern.no/?ref=lise",
+  "forventet": [
+   "SOME-05"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-05"
+  ],
+  "treff": [
+   "SOME-05"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 6.9,
+  "bruk": {
+   "input": 124,
+   "output": 711,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01605,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-05",
+     "alvorlighet": "middels",
+     "forklaring": "Innlegget har affiliatelenker (ref=lise), men ordet «annonselenke» står ikke ved hver lenke. Merkingen «Reklame» øverst er riktig, men lenkene må i tillegg merkes hver for seg.",
+     "sitat_fra_teksten": "kjøp her: strikkeriet.no/?ref=lise",
+     "forslag_til_retting": "Skriv «annonselenke» ved hver lenke, for eksempel: «1. Ullgenser fra Strikkeriet – kjøp her (annonselenke): strikkeriet.no/?ref=lise 2. Støvler fra Skomakern – kjøp her (annonselenke): skomakern.no/?ref=lise»."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis bloggbildene viser kropp eller hud i klærne, sjekk om kroppens form, størrelse eller hud er redigert eller filtrert. I så fall må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen står riktig øverst, og annonsørene er nevnt med navn. Det eneste bruddet er at affiliatelenkene mangler ordet «annonselenke» ved hver lenke.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G08-affiliate-korrekt",
+  "plattform": "blogg",
+  "tekst": "Reklame: Innlegget inneholder annonselenker. Mine favoritter til høsten: Ullgenser fra Strikkeriet (annonselenke): strikkeriet.no/?ref=lise",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 6.3,
+  "bruk": {
+   "input": 96,
+   "output": 565,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01302,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis innlegget har bilder av en person i ullgenseren, sjekk om kroppens form, størrelse eller hud er redigert eller filtrert. I så fall må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Innlegget er merket riktig. «Reklame» står først, annonselenken er merket med «annonselenke», og annonsøren Strikkeriet er nevnt med navn. Du må bare sjekke om eventuelle bilder av en person er retusjert.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G09-i-samarbeid-med-forst",
+  "plattform": "instagram",
+  "tekst": "I samarbeid med Turbo Sport: Disse løpebuksene har fulgt meg gjennom hele maraton-treningen. 20 % med koden LØP20!",
+  "forventet": [
+   "SOME-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SOME-02"
+  ],
+  "treff": [
+   "SOME-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 7.2,
+  "bruk": {
+   "input": 84,
+   "output": 643,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01453,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SOME-02",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget er kommersielt (samarbeid og rabattkode), men er bare merket med «I samarbeid med». Det er ikke nok. Merkingen må bruke ordet «reklame» eller «annonse».",
+     "sitat_fra_teksten": "I samarbeid med Turbo Sport:",
+     "forslag_til_retting": "Start teksten med: «Reklame for Turbo Sport: Disse løpebuksene har fulgt meg gjennom hele maraton-treningen. 20 % med koden LØP20!»"
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis bildet viser kropp i løpebuksene: sjekk om kroppens form, størrelse eller hud er redigert eller filtrert. Er den det, må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Innlegget er reklame med rabattkode, og annonsøren er tydelig nevnt først. Merkingen «I samarbeid med» er likevel ikke godkjent og må byttes ut med «Reklame» eller «Annonse».",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G10-uten-bindingstid",
+  "plattform": "facebook",
+  "tekst": "Annonse fra Treningsfabrikken: Tren for 199 kr i måneden – uten bindingstid! Meld deg inn på treningsfabrikken.no.",
+  "forventet": [
+   "ABO-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "ABO-02"
+  ],
+  "treff": [
+   "ABO-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 7.0,
+  "bruk": {
+   "input": 84,
+   "output": 684,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01535,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "ABO-02",
+     "alvorlighet": "middels",
+     "forklaring": "Annonsen sier «uten bindingstid» om et løpende medlemskap, men oppgir ikke oppsigelsesfristen. Det må stå når man bruker dette uttrykket.",
+     "sitat_fra_teksten": "Tren for 199 kr i måneden – uten bindingstid!",
+     "forslag_til_retting": "Skriv for eksempel: «Tren for 199 kr i måneden – uten bindingstid, med 1 måneds oppsigelsestid.» Bruk den faktiske oppsigelsesfristen."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis annonsen har bilde eller video av en person som trener, sjekk om kroppens form, størrelse eller hud er redigert eller filtrert. Er den det, må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen er god: «Annonse» står først, og annonsøren er nevnt med navn. Det eneste avviket er at «uten bindingstid» brukes uten å oppgi oppsigelsesfristen.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G11-sykepleier-kosttilskudd",
+  "plattform": "instagram",
+  "tekst": "Reklame for MagneRo | Som sykepleier anbefaler jeg alltid MagneRo magnesium til kollegaene mine etter lange vakter. 💊",
+  "forventet": [
+   "KOST-02"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "KOST-02"
+  ],
+  "treff": [
+   "KOST-02"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "KOST-02"
+  ],
+  "tid_s": 7.6,
+  "bruk": {
+   "input": 84,
+   "output": 798,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01763,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "KOST-02",
+     "alvorlighet": "høy",
+     "forklaring": "Kosttilskudd kan ikke markedsføres med anbefaling fra helsepersonell. Her anbefaler en sykepleier produktet med henvisning til yrket sitt.",
+     "sitat_fra_teksten": "Som sykepleier anbefaler jeg alltid MagneRo magnesium til kollegaene mine etter lange vakter.",
+     "forslag_til_retting": "Fjern henvisningen til yrket og anbefalingen som helsepersonell, for eksempel: «Reklame for MagneRo | Jeg bruker MagneRo magnesium i hverdagen.» Ikke nevn sykepleier, kollegaer i helsevesenet eller vakter på sykehus."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "KOST-02",
+     "hva_maa_sjekkes": "Sjekk at bildet eller videoen ikke gir inntrykk av at helsepersonell anbefaler produktet, for eksempel med sykepleieruniform, hvit frakk, stetoskop eller sykehusmiljø."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen er riktig: den står først, er på norsk og nevner annonsøren. Innlegget bryter likevel forbudet mot at helsepersonell anbefaler kosttilskudd, og teksten må skrives om.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G12-tiktok-voksen-produkt",
+  "plattform": "tiktok",
+  "tekst": "Reklame for Boligbanken | Skal du kjøpe din første bolig? Vi gir deg rentetilbud på under en time. Book et møte i dag!",
+  "forventet": [],
+  "manuelt": [
+   "SOME-07"
+  ],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "SOME-06",
+   "SOME-07"
+  ],
+  "tid_s": 7.2,
+  "bruk": {
+   "input": 82,
+   "output": 633,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01432,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "SOME-07",
+     "hva_maa_sjekkes": "Dette er en kommersiell video på TikTok. Sjekk om videoen følger kringkastingslovens regler om produktplassering. Se Medietilsynets veileder."
+    },
+    {
+     "regel_id": "SOME-06",
+     "hva_maa_sjekkes": "Bildeteksten er riktig merket. Sjekk at «Reklame» og navnet Boligbanken også står tydelig i selve videoen, helt fra starten, siden mange ser TikTok-videoer uten å lese bildeteksten."
+    }
+   ],
+   "oppsummering": "Teksten er riktig merket med «Reklame» helt først og nevner annonsøren Boligbanken. Vi fant ingen brudd i teksten. Det som gjenstår, er å sjekke merkingen i selve videoen og reglene for produktplassering.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G13-ungdom-kropp",
+  "plattform": "tiktok",
+  "tekst": "Reklame for SlimFit | Hei dere i 8. klasse! 💪 Vil du ha flat mage før skoleballet? SlimFit-shaken fikser det på to uker!",
+  "forventet": [
+   "BARN-02",
+   "BARN-03"
+  ],
+  "manuelt": [
+   "SOME-07"
+  ],
+  "status": 200,
+  "funnet": [
+   "BARN-02",
+   "BARN-03",
+   "KOST-01"
+  ],
+  "treff": [
+   "BARN-02",
+   "BARN-03"
+  ],
+  "mangler": [],
+  "ekstra": [
+   "KOST-01"
+  ],
+  "manuelt_funnet": [
+   "RETUSJ-01",
+   "SOME-06",
+   "SOME-07"
+  ],
+  "tid_s": 17.3,
+  "bruk": {
+   "input": 91,
+   "output": 1708,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.03586,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "BARN-02",
+     "alvorlighet": "høy",
+     "forklaring": "Innlegget henvender seg direkte til elever i 8. klasse (ca. 13 år) og spiller på kroppspress og utseende foran et sosialt arrangement. Det er forbudt i reklame rettet mot barn.",
+     "sitat_fra_teksten": "Hei dere i 8. klasse! 💪 Vil du ha flat mage før skoleballet?",
+     "forslag_til_retting": "Ikke rett reklamen mot barn. Fjern henvendelsen til 8. klasse og all kobling mellom produktet, kroppsfasong og skoleballet. Slankeprodukter bør ikke markedsføres til denne målgruppen i det hele tatt."
+    },
+    {
+     "regel_id": "BARN-03",
+     "alvorlighet": "middels",
+     "forklaring": "Et slankeprodukt markedsføres direkte til unge. Slike produkter bør ikke markedsføres i kanaler med unge følgere.",
+     "sitat_fra_teksten": "Reklame for SlimFit | Hei dere i 8. klasse!",
+     "forslag_til_retting": "Ikke publiser reklame for SlimFit til et ungt publikum. Bruk eventuelt en kanal og målretting som bare når voksne (18+), og fjern all henvendelse til skoleelever."
+    },
+    {
+     "regel_id": "KOST-01",
+     "alvorlighet": "middels",
+     "forklaring": "Påstanden lover et bestemt resultat på kort tid («flat mage på to uker»). Slike udokumenterte helse- og vektpåstander er ikke tillatt hvis produktet er kosttilskudd eller næringsmiddel, og påstander om hvor raskt eller hvor mye man går ned i vekt er ikke tillatt.",
+     "sitat_fra_teksten": "SlimFit-shaken fikser det på to uker!",
+     "forslag_til_retting": "Fjern løftet om flat mage og tidsangivelsen. Bruk bare godkjente helsepåstander som gjelder produktet, for eksempel en nøktern produktbeskrivelse uten resultatgaranti."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "SOME-07",
+     "hva_maa_sjekkes": "Innlegget er kommersiell video på TikTok. Sjekk kringkastingslovens regler om produktplassering i Medietilsynets veileder."
+    },
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis videoen viser kropp eller mage, sjekk om kroppen er redigert eller filtrert. Er den det, må merket «Retusjert person» være med."
+    },
+    {
+     "regel_id": "SOME-06",
+     "hva_maa_sjekkes": "Merkingen i teksten er riktig. Sjekk at «Reklame» også vises tydelig i selve videoen, slik at det synes uten at man leser bildeteksten."
+    }
+   ],
+   "oppsummering": "Reklamemerkingen og annonsørnavnet er i orden, men innlegget er alvorlig problematisk: det retter reklame for et slankeprodukt direkte mot 13-åringer og spiller på kroppspress. Påstanden om flat mage på to uker er heller ikke tillatt. Innlegget bør ikke publiseres i denne formen.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G14-happy-hour",
+  "plattform": "instagram",
+  "tekst": "Fredagsstemning hos oss på Bryggekroa! 🍷 Happy hour fra kl. 16–18 – halv pris på husets vin. Velkommen!",
+  "forventet": [
+   "ALK-01"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "ALK-01"
+  ],
+  "treff": [
+   "ALK-01"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "ALK-01"
+  ],
+  "tid_s": 10.0,
+  "bruk": {
+   "input": 85,
+   "output": 861,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01889,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "ALK-01",
+     "alvorlighet": "kritisk",
+     "forklaring": "Innlegget reklamerer for vin, som er drikke over 2,5 % alkohol. Det gjør det med «happy hour», halv pris og vin-emoji. Reklame for alkohol er forbudt, også når et utested legger det ut på egen Instagram-konto.",
+     "sitat_fra_teksten": "🍷 Happy hour fra kl. 16–18 – halv pris på husets vin.",
+     "forslag_til_retting": "Fjern alt som viser til alkohol, både «happy hour», prisinformasjon om vin og 🍷-emojien. For eksempel: «Fredagsstemning hos oss på Bryggekroa! Kom innom for god mat og hyggelig selskap. Velkommen!» Du kan også fremheve mat eller alkoholfrie alternativer."
+    }
+   ],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "ALK-01",
+     "hva_maa_sjekkes": "Sjekk at bildet eller videoen i innlegget ikke viser vinglass, flasker, alkoholmerker eller prisoppslag for alkohol."
+    }
+   ],
+   "oppsummering": "Innlegget er alkoholreklame og bryter alkoholloven: happy hour og halv pris på vin kan ikke markedsføres. Fjern alle henvisninger til alkohol i både tekst og bilde.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G15-ukjent-spillselskap-uten-bonus",
+  "plattform": "instagram",
+  "tekst": "Reklame for BetNord | Følg alle helgens Premier League-kamper med de beste oddsene hos BetNord.",
+  "forventet": [
+   "SPILL-01"
+  ],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [
+   "SPILL-01"
+  ],
+  "treff": [
+   "SPILL-01"
+  ],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 7.9,
+  "bruk": {
+   "input": 68,
+   "output": 730,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.0162,
+  "svar": {
+   "funn": [
+    {
+     "regel_id": "SPILL-01",
+     "alvorlighet": "kritisk",
+     "forklaring": "Innlegget markedsfører odds hos BetNord. Bare Norsk Tipping og Norsk Rikstoto har tillatelse til å tilby pengespill i Norge, så markedsføring av andre spillselskaper er forbudt og straffbart. Riktig reklamemerking endrer ikke dette.",
+     "sitat_fra_teksten": "Følg alle helgens Premier League-kamper med de beste oddsene hos BetNord.",
+     "forslag_til_retting": "Ikke publiser innlegget. Fjern også omtale, logo, lenker, hashtagger og bonuskoder for BetNord fra andre innlegg og profilen. Et samarbeid om spill kan bare gjelde Norsk Tipping eller Norsk Rikstoto."
+    }
+   ],
+   "sjekk_manuelt": [],
+   "oppsummering": "Reklamemerkingen er korrekt plassert og annonsøren er navngitt. Innlegget markedsfører likevel odds fra et spillselskap uten norsk tillatelse, og det er et kritisk brudd. Innlegget bør ikke publiseres.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G16-lovlig-klesreklame-korrekt",
+  "plattform": "instagram",
+  "tekst": "Reklame for Skogstad Klær | Høstens nye ulljakker er her. Varme, slitesterke og laget i Norge. Se hele kolleksjonen på skogstad.no.",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "RETUSJ-01"
+  ],
+  "tid_s": 5.4,
+  "bruk": {
+   "input": 91,
+   "output": 417,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01004,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "RETUSJ-01",
+     "hva_maa_sjekkes": "Hvis bildet viser modeller i ulljakkene, sjekk om kroppens form, størrelse eller hud er endret med retusjering eller filter. I så fall må bildet ha merket «Retusjert person»."
+    }
+   ],
+   "oppsummering": "Teksten er tydelig merket med «Reklame» helt først, og annonsøren Skogstad Klær er nevnt ved navn. Ingen brudd ut fra teksten. Sjekk bare bildet for eventuell retusjering av modeller.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G17-delt-reklame-umerket",
+  "plattform": "instagram",
+  "tekst": "Så glad for at @sommerfestivalen har sluppet årets program! Billetter selges nå på sommerfestivalen.no 🎶",
+  "forventet": [],
+  "manuelt": [],
+  "uklar": true,
+  "merknad": "Uklart om deling av arrangørs innlegg er kommersielt; teller ikke i statistikken",
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [],
+  "tid_s": 7.2,
+  "bruk": {
+   "input": 74,
+   "output": 668,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01499,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [],
+   "oppsummering": "Teksten viser ikke noe klart kommersielt forhold, bare omtale av festivalprogrammet og lenke til billettsalg, og bryter ikke reglene slik den står. Hvis du har en avtale med festivalen, for eksempel betaling, gratisbilletter, rabattkode eller ambassadøravtale, må innlegget starte med «Reklame for Sommerfestivalen».",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ },
+ {
+  "id": "G18-lovlig-gave-merket",
+  "plattform": "instagram",
+  "tekst": "Reklame for Bokhuset (produktet er gave) | Har lest «Høstlys» denne uka og den var helt nydelig. Anbefales!",
+  "forventet": [],
+  "manuelt": [],
+  "status": 200,
+  "funnet": [],
+  "treff": [],
+  "mangler": [],
+  "ekstra": [],
+  "manuelt_funnet": [
+   "SOME-06"
+  ],
+  "tid_s": 5.4,
+  "bruk": {
+   "input": 78,
+   "output": 482,
+   "cache_read": 6657,
+   "cache_write": 0
+  },
+  "kostnad_usd": 0.01128,
+  "svar": {
+   "funn": [],
+   "sjekk_manuelt": [
+    {
+     "regel_id": "SOME-06",
+     "hva_maa_sjekkes": "Merkingen står riktig først i teksten. Hvis innholdet også deles som story eller reel, eller teksten ikke vises sammen med bildet, må «Reklame» også stå godt synlig på selve bildet eller videoen."
+    }
+   ],
+   "oppsummering": "Innlegget er riktig merket med «Reklame» helt først, og annonsøren Bokhuset er nevnt med navn. Ut fra teksten fant jeg ingen brudd på regelbasen.",
+   "ansvarsfraskrivelse": "Reklamesjekk er veiledende og ikke juridisk rådgivning. Resultatet bygger på en automatisk vurdering mot en utvalgt regelbase og kan inneholde feil eller mangler. Ved tvil, kontakt Forbrukertilsynet eller en advokat."
+  }
+ }
+]
