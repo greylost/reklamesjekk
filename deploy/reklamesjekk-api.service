@@ -1,0 +1,20 @@
+[Unit]
+Description=Reklamesjekk API (FastAPI/uvicorn)
+After=network.target
+
+[Service]
+User=claude
+Group=claude
+WorkingDirectory=/srv/reklamesjekk
+EnvironmentFile=-/etc/reklamesjekk/env
+ExecStart=/srv/reklamesjekk/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8100 --workers 2 --proxy-headers --forwarded-allow-ips 127.0.0.1
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/srv/reklamesjekk/data
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
