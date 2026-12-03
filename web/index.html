@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reklamesjekk – les annonsen før du publiserer</title>
-<meta name="description" content="Lim inn teksten før du publiserer. Vi leser den mot markedsføringsloven og Forbrukertilsynets veiledere og sier fra hvis noe bør endres.">
+<title>Reklamesjekk – sjekk reklameteksten før du publiserer</title>
+<meta name="description" content="Gratis sjekk av annonser og sponsede innlegg mot norske regler for reklamemerking, alkohol, pengespill, kosttilskudd og markedsføring mot barn.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="stil.css">
 </head>
@@ -23,13 +23,13 @@
   <div class="ark">
     <div class="spalte">
       <h1>Les annonsen før den går ut</h1>
-      <p class="ingress">Lim inn teksten før du publiserer. Vi leser den mot markedsføringsloven og Forbrukertilsynets veiledere og sier fra hvis noe bør endres.</p>
+      <p class="ingress">Lim inn teksten før du publiserer, så sier vi fra hvis noe bør endres.</p>
 
       <form id="skjema" class="skjema" novalidate>
         <label for="tekst">Teksten, slik den skal publiseres</label>
         <textarea id="tekst" name="tekst" rows="9" maxlength="5000" required
           placeholder="Elsker denne serumen fra @glowskin! Bruk koden ANNE20 for 20 % rabatt #samarbeid"></textarea>
-        <p class="hjelp"><span>Bilder og video ser vi ikke. Dem må du sjekke selv.</span> <span class="teller"><span id="tegn">0</span> av 5000 tegn</span></p>
+        <p class="hjelp"><button type="button" class="lenkeknapp" id="eksempel">Prøv med et eksempel</button> <span class="teller"><span id="tegn">0</span> av 5000 tegn</span></p>
 
         <fieldset>
           <legend>Hvor skal den publiseres?</legend>
@@ -46,25 +46,13 @@
 
         <p class="send">
           <button type="submit" id="knapp">Sjekk annonsen</button>
-          <span id="kvote" class="kvote" aria-live="polite"></span>
+          <span class="send-info"><span id="kvote" class="kvote" aria-live="polite"></span><span class="trygg">Teksten lagres ikke. <a href="personvern/">Personvern</a></span></span>
         </p>
       </form>
 
       <div id="melding" class="melding" role="alert" hidden></div>
     </div>
 
-    <aside class="marg" aria-label="Hva vi ser etter">
-      <p class="marg-tittel">Hva vi ser etter</p>
-      <ul class="marg-liste">
-        <li>At reklame er merket med «reklame» eller «annonse», først i teksten, med annonsørens navn.</li>
-        <li>At annonselenker er merket.</li>
-        <li>Alkohol, pengespill og kosttilskudd, som har egne forbud.</li>
-        <li>Gratis prøver som egentlig er abonnement.</li>
-        <li>Kjøpsmas og kroppspress rettet mot barn og unge.</li>
-        <li>Retusjert kropp og hud.</li>
-      </ul>
-      <p class="marg-fot"><span id="antall-regler">19</span> regler · sist oppdatert 2. desember 2026</p>
-    </aside>
   </div>
 
   <section id="resultat" class="resultat" hidden tabindex="-1" aria-labelledby="resultat-tittel">
@@ -81,16 +69,18 @@
     <div class="ark">
       <div class="spalte">
         <div id="manuelt"></div>
+        <p class="forbehold">Veiledende vurdering, ikke juridisk råd. <a href="vilkar/">Les mer</a></p>
       </div>
     </div>
   </section>
 
-  <footer class="fotnoter" id="personvern">
-    <p><span class="fn">*</span> Reklamesjekk er en automatisk gjennomlesing, ikke juridisk rådgivning. Den kan ta feil og overse ting. Er du i tvil, spør Forbrukertilsynet eller en advokat.</p>
-    <p><span class="fn">**</span> Teksten sendes til Anthropic (språkmodellen Claude) for å bli lest. Anthropic trener ikke modellene sine på slike data. Vi lagrer ikke teksten, bare når sjekken ble gjort, hvor lang teksten var og hva den kostet. For å telle gratis sjekker lagrer vi en kode laget av IP-adressen din, ikke selve adressen, i 48 timer. Serverens tekniske logger med IP-adresse slettes etter 14 dager. Ingen informasjonskapsler, ingen sporing. Lim ikke inn personopplysninger.</p>
-    <p class="kolofon">Reklamesjekk · advertising-sites.com</p>
-  </footer>
 </main>
+
+<footer class="bunnlinje">
+  <nav class="ramme" aria-label="Om tjenesten">
+    <a href="slik-fungerer-det/">Slik fungerer det</a> · <a href="regelverket/">Regelverket</a> · <a href="personvern/">Personvern</a> · <a href="vilkar/">Vilkår</a>
+  </nav>
+</footer>
 
 <script src="app.js"></script>
 </body>

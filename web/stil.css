@@ -184,6 +184,54 @@ button[disabled] { opacity: .6; cursor: progress; }
 @media (max-width: 480px) {
   body { font-size: 17px; }
   main > .ark:first-child { padding-top: 30px; }
-  button { width: 100%; }
+  #knapp { width: 100%; }
   .manus { padding: 14px; font-size: 15px; }
 }
+
+/* Forside: rolige småtekster */
+.lenkeknapp {
+  font: italic .85rem/1.4 var(--serif);
+  color: var(--dempet);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--rod);
+  text-underline-offset: 3px;
+}
+.lenkeknapp:hover { color: var(--rod); background: none; }
+.send-info { display: flex; flex-direction: column; gap: 2px; }
+.trygg { font-size: .82rem; color: var(--dempet); }
+.trygg a { color: var(--dempet); }
+.forbehold { margin: 28px 0 0; font-size: .82rem; color: var(--dempet); font-style: italic; }
+.forbehold a { color: var(--dempet); }
+
+.bunnlinje { margin-top: 72px; border-top: 1px solid var(--linje); padding: 18px 0 40px; font-size: .85rem; color: var(--dempet); }
+.bunnlinje a { color: var(--dempet); text-decoration-color: var(--linje); }
+.bunnlinje a:hover { color: var(--rod); }
+.bunnlinje a[aria-current] { color: var(--blekk); text-decoration: none; }
+
+/* Infosider */
+.tekstside { max-width: 64ch; padding: 44px 0 0; }
+.tekstside h1 { margin-bottom: 18px; }
+.tekstside h2 { font-size: 1.2rem; font-weight: 600; margin: 34px 0 8px; }
+.tekstside p, .tekstside li { max-width: 64ch; }
+.tekstside ul { padding-left: 20px; }
+.tekstside li { margin: 6px 0; }
+.tekstside .ingress { margin-bottom: 8px; }
+.tekstside .plassholder { color: var(--dempet); font-style: italic; border-left: 2px solid var(--linje); padding-left: 12px; }
+.sist-endret { font-size: .82rem; color: var(--dempet); font-style: italic; margin-top: 36px; }
+
+.regelgruppe { margin: 34px 0 0; }
+.regelgruppe h2 { margin: 0 0 4px; }
+.regel { padding: 16px 0; border-top: 1px solid var(--linje); }
+.regel h3 { font-size: 1rem; font-weight: 600; margin: 0 0 4px; }
+.regel h3 .id { font: .8rem var(--mono); color: var(--dempet); font-weight: 400; margin-left: 6px; }
+.regel p { margin: 4px 0; font-size: .95rem; }
+.regel .meta { font-size: .85rem; color: var(--dempet); }
+.regel .meta a { color: var(--dempet); }
+.regel .status-verifiseres { color: var(--rod); }
+.innhold-liste { columns: 2; column-gap: 32px; padding-left: 0 !important; list-style: none; font-size: .95rem; }
+.innhold-liste li { margin: 2px 0 !important; break-inside: avoid; }
+@media (max-width: 480px) { .innhold-liste { columns: 1; } }

@@ -185,10 +185,12 @@
       .then(function () { knapp.disabled = false; knapp.textContent = "Sjekk annonsen"; });
   });
 
-  // Vis antall regler fra API-et
-  fetch(API + "helse").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-    if (d && d.regler) document.getElementById("antall-regler").textContent = d.regler;
-  }).catch(function () {});
+  var EKSEMPEL = "Elsker denne serumen fra @glowskin! Huden min har aldri vært så glatt.\n\nBruk koden ANNE20 for 20 % rabatt – link i bio!\n\n#hudpleie #samarbeid #ad";
+  document.getElementById("eksempel").addEventListener("click", function () {
+    tekstfelt.value = EKSEMPEL;
+    tegn.textContent = EKSEMPEL.length;
+    tekstfelt.focus();
+  });
 
   hentKvote();
 })();

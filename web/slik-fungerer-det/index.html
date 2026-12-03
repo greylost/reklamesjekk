@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slik fungerer Reklamesjekk</title>
+<meta name="description" content="Hvordan Reklamesjekk leser annonsen din, hva den kan og ikke kan, og hvem som står bak.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+
+<header class="hode">
+  <div class="ramme">
+    <a class="ordmerke" href="../" aria-label="Reklamesjekk, til start">
+      Reklame<span class="innskudd">sjekk<svg viewBox="0 0 120 14" aria-hidden="true" focusable="false"><path d="M2 9.5c14-3.2 29-4.6 44-4.1 9 .3 15 1.6 24 1.3 15-.5 31-3.6 48-2.6"/></svg></span>
+    </a>
+  </div>
+</header>
+
+<main class="ramme">
+<article class="tekstside">
+<h1>Slik fungerer det</h1>
+<p class="ingress">Du limer inn teksten. Vi leser den opp mot en samling regler for markedsføring i Norge, og sier fra om det vi finner.</p>
+
+<h2>Hva som skjer når du trykker «Sjekk annonsen»</h2>
+<p>Teksten sendes til en språkmodell (Claude, fra Anthropic) sammen med regelsamlingen vår. Modellen har bare lov til å vurdere teksten mot disse reglene, og må vise til hvilken regel hvert funn gjelder. Svaret kommer tilbake på noen sekunder.</p>
+<p>Du får se teksten din med det som bør endres markert, og en merknad for hvert funn: hvilken regel det gjelder, hvorfor, et forslag til hvordan du kan skrive det i stedet, og hvor regelen kommer fra.</p>
+
+<h2>Hva vi sjekker</h2>
+<p>Regelsamlingen har 19 regler, sist gjennomgått 2. desember 2026. Den dekker blant annet reklamemerking i sosiale medier, annonselenker, alkohol, pengespill, kosttilskudd, abonnementer og markedsføring mot barn og unge. Du kan lese alle reglene på siden <a href="../regelverket/">Regelverket</a>.</p>
+
+<h2>Hva vi ikke kan</h2>
+<ul>
+<li>Vi ser bare teksten. Bilder, video og lyd må du sjekke selv. Der det er relevant, får du en liste over hva du bør se etter.</li>
+<li>Vi kjenner ikke avtalen din med annonsøren, hvem som følger deg, eller hvordan innlegget ser ut i appen.</li>
+<li>Regelsamlingen dekker ikke alt. Prisopplysninger, miljøpåstander, tobakk og legemidler er ikke med ennå.</li>
+<li>Vurderingen gjøres av en maskin og kan ta feil, både ved å overse noe og ved å se problemer som ikke er der.</li>
+</ul>
+<p>Bruk Reklamesjekk som en ekstra gjennomlesing før du publiserer. Er du usikker, kan du spørre Forbrukertilsynet eller en advokat.</p>
+
+<h2>Hvem står bak</h2>
+<p class="plassholder">Firmaopplysninger kommer her.</p>
+</article>
+</main>
+
+<footer class="bunnlinje">
+  <nav class="ramme" aria-label="Om tjenesten">
+    <a href="../">Sjekk en annonse</a> · <a href="../slik-fungerer-det/" aria-current="page">Slik fungerer det</a> · <a href="../regelverket/">Regelverket</a> · <a href="../personvern/">Personvern</a> · <a href="../vilkar/">Vilkår</a>
+  </nav>
+</footer>
+</body>
+</html>
