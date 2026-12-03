@@ -3,76 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reklamesjekk – sjekk annonsen din gratis</title>
-<meta name="description" content="Lim inn reklameteksten din og få en rask, veiledende sjekk mot norske regler for reklamemerking, alkohol, pengespill, kosttilskudd, abonnement og markedsføring mot barn.">
+<title>Reklamesjekk – les annonsen før du publiserer</title>
+<meta name="description" content="Lim inn teksten før du publiserer. Vi leser den mot markedsføringsloven og Forbrukertilsynets veiledere og sier fra hvis noe bør endres.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
-<header class="topp">
-  <div class="bredde">
-    <p class="merke">Reklamesjekk</p>
+
+<header class="hode">
+  <div class="ramme">
+    <a class="ordmerke" href="./" aria-label="Reklamesjekk, til start">
+      Reklame<span class="innskudd">sjekk<svg viewBox="0 0 120 14" aria-hidden="true" focusable="false"><path d="M2 9.5c14-3.2 29-4.6 44-4.1 9 .3 15 1.6 24 1.3 15-.5 31-3.6 48-2.6"/></svg></span>
+    </a>
   </div>
 </header>
 
-<main class="bredde">
-  <section class="intro">
-    <h1>Er annonsen din innenfor reglene?</h1>
-    <p>Lim inn teksten til et innlegg eller en annonse. Reklamesjekk går gjennom den mot norske regler for reklamemerking i sosiale medier, alkohol, pengespill, kosttilskudd, abonnement og markedsføring mot barn, og forteller hva du bør rette.</p>
-  </section>
+<main class="ramme">
 
-  <form id="skjema" class="kort" novalidate>
-    <label for="tekst">Annonsetekst</label>
-    <textarea id="tekst" name="tekst" rows="8" maxlength="5000" required
-      placeholder="F.eks.: Elsker denne serumen fra @glowskin 😍 Bruk koden ANNE20 for 20 % rabatt! #samarbeid"></textarea>
-    <div class="rad-info"><span id="tegn">0</span> / 5000 tegn</div>
+  <div class="ark">
+    <div class="spalte">
+      <h1>Les annonsen før den går ut</h1>
+      <p class="ingress">Lim inn teksten før du publiserer. Vi leser den mot markedsføringsloven og Forbrukertilsynets veiledere og sier fra hvis noe bør endres.</p>
 
-    <label for="plattform">Hvor skal den publiseres?</label>
-    <select id="plattform" name="plattform">
-      <option value="instagram">Instagram</option>
-      <option value="tiktok">TikTok</option>
-      <option value="facebook">Facebook</option>
-      <option value="snapchat">Snapchat</option>
-      <option value="youtube">YouTube</option>
-      <option value="blogg">Blogg</option>
-      <option value="annet">Annet</option>
-    </select>
+      <form id="skjema" class="skjema" novalidate>
+        <label for="tekst">Teksten, slik den skal publiseres</label>
+        <textarea id="tekst" name="tekst" rows="9" maxlength="5000" required
+          placeholder="Elsker denne serumen fra @glowskin! Bruk koden ANNE20 for 20 % rabatt #samarbeid"></textarea>
+        <p class="hjelp"><span>Bilder og video ser vi ikke. Dem må du sjekke selv.</span> <span class="teller"><span id="tegn">0</span> av 5000 tegn</span></p>
 
-    <div class="handling">
-      <button type="submit" id="knapp">Sjekk annonsen</button>
-      <span id="kvote" class="kvote" aria-live="polite"></span>
+        <fieldset>
+          <legend>Hvor skal den publiseres?</legend>
+          <div class="valg">
+            <label><input type="radio" name="plattform" value="instagram" checked>Instagram</label>
+            <label><input type="radio" name="plattform" value="tiktok">TikTok</label>
+            <label><input type="radio" name="plattform" value="facebook">Facebook</label>
+            <label><input type="radio" name="plattform" value="snapchat">Snapchat</label>
+            <label><input type="radio" name="plattform" value="youtube">YouTube</label>
+            <label><input type="radio" name="plattform" value="blogg">Blogg</label>
+            <label><input type="radio" name="plattform" value="annet">Annet</label>
+          </div>
+        </fieldset>
+
+        <p class="send">
+          <button type="submit" id="knapp">Sjekk annonsen</button>
+          <span id="kvote" class="kvote" aria-live="polite"></span>
+        </p>
+      </form>
+
+      <div id="melding" class="melding" role="alert" hidden></div>
     </div>
-    <p class="personvern-kort">Teksten sendes til Anthropic (Claude) for analyse. Vi lagrer ikke teksten. <a href="#personvern">Les mer</a></p>
-  </form>
 
-  <div id="melding" class="melding" role="alert" hidden></div>
+    <aside class="marg" aria-label="Hva vi ser etter">
+      <p class="marg-tittel">Hva vi ser etter</p>
+      <ul class="marg-liste">
+        <li>At reklame er merket med «reklame» eller «annonse», først i teksten, med annonsørens navn.</li>
+        <li>At annonselenker er merket.</li>
+        <li>Alkohol, pengespill og kosttilskudd, som har egne forbud.</li>
+        <li>Gratis prøver som egentlig er abonnement.</li>
+        <li>Kjøpsmas og kroppspress rettet mot barn og unge.</li>
+        <li>Retusjert kropp og hud.</li>
+      </ul>
+      <p class="marg-fot"><span id="antall-regler">19</span> regler · sist oppdatert 2. desember 2026</p>
+    </aside>
+  </div>
 
-  <section id="resultat" class="resultat" hidden aria-live="polite">
-    <h2>Resultat</h2>
-    <p id="oppsummering" class="oppsummering"></p>
-    <div id="funn"></div>
-    <div id="manuelt"></div>
-    <p id="ansvar" class="ansvar"></p>
+  <section id="resultat" class="resultat" hidden tabindex="-1" aria-labelledby="resultat-tittel">
+    <div class="ark">
+      <div class="spalte fast">
+        <h2 id="resultat-tittel">Gjennomlest</h2>
+        <p id="oppsummering" class="oppsummering"></p>
+        <div id="manus" class="manus"></div>
+      </div>
+      <div class="marg">
+        <ol id="notater" class="notater"></ol>
+      </div>
+    </div>
+    <div class="ark">
+      <div class="spalte">
+        <div id="manuelt"></div>
+      </div>
+    </div>
   </section>
 
-  <section class="info" id="personvern">
-    <h2>Viktig å vite</h2>
-    <p><strong>Veiledende, ikke juridisk rådgivning.</strong> Reklamesjekk er en automatisk vurdering mot en utvalgt regelbase og kan ta feil eller overse ting. Den ser bare teksten, ikke bilder eller video. Ved tvil, kontakt Forbrukertilsynet eller en advokat.</p>
-    <h3>Personvern</h3>
-    <ul>
-      <li>Teksten du limer inn sendes til Anthropic, som leverer KI-modellen Claude, for å bli analysert. Anthropic bruker ikke slike data til å trene modellene sine.</li>
-      <li>Vi lagrer ikke teksten. Vi lagrer bare anonym bruksstatistikk: tidspunkt, tekstlengde og hvor mye analysen kostet.</li>
-      <li>For å begrense antall gratis sjekker lagrer vi en ugjenkallelig kode (hash) av IP-adressen din i 48 timer.</li>
-      <li>Serveren fører vanlige tekniske logger med IP-adresse, som slettes automatisk etter 14 dager.</li>
-      <li>Siden bruker ingen informasjonskapsler (cookies) og ingen sporing.</li>
-      <li>Ikke lim inn personopplysninger eller hemmelig informasjon.</li>
-    </ul>
-  </section>
+  <footer class="fotnoter" id="personvern">
+    <p><span class="fn">*</span> Reklamesjekk er en automatisk gjennomlesing, ikke juridisk rådgivning. Den kan ta feil og overse ting. Er du i tvil, spør Forbrukertilsynet eller en advokat.</p>
+    <p><span class="fn">**</span> Teksten sendes til Anthropic (språkmodellen Claude) for å bli lest. Anthropic trener ikke modellene sine på slike data. Vi lagrer ikke teksten, bare når sjekken ble gjort, hvor lang teksten var og hva den kostet. For å telle gratis sjekker lagrer vi en kode laget av IP-adressen din, ikke selve adressen, i 48 timer. Serverens tekniske logger med IP-adresse slettes etter 14 dager. Ingen informasjonskapsler, ingen sporing. Lim ikke inn personopplysninger.</p>
+    <p class="kolofon">Reklamesjekk · advertising-sites.com</p>
+  </footer>
 </main>
-
-<footer class="bunn">
-  <div class="bredde">Reklamesjekk · advertising-sites.com</div>
-</footer>
 
 <script src="app.js"></script>
 </body>
