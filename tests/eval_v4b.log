@@ -1,0 +1,67 @@
+ 1 E01-rabattkode-umerket         200   7.6s  forventet=['SOME-01', 'SOME-04'] funnet=['SOME-01', 'SOME-04'] manuelt=[]  cache_read=6723 kr=0.185
+ 2 E02-ad-samarbeid-nederst       200   9.7s  forventet=['SOME-02', 'SOME-03'] funnet=['SOME-02', 'SOME-03'] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.235
+ 3 E03-sponset-ol                 200   9.8s  forventet=['ALK-01', 'ALK-02'] funnet=['ALK-01', 'ALK-02'] manuelt=[]  cache_read=6723 kr=0.223
+ 4 E04-casino-bonus               200   9.6s  forventet=['SPILL-01'] funnet=['SOME-01', 'SPILL-01'] manuelt=['SOME-07']  cache_read=6723 kr=0.246
+ 5 E05-kosttilskudd-demens-lege   200   8.8s  forventet=['KOST-01', 'KOST-02'] funnet=['KOST-01', 'KOST-02'] manuelt=[]  cache_read=6723 kr=0.203
+ 6 E06-gratis-provepakke-abo      200  11.4s  forventet=['ABO-01', 'ABO-02'] funnet=['ABO-01', 'ABO-02'] manuelt=[]  cache_read=6723 kr=0.283
+ 7 E07-be-mamma-kjope             200  11.0s  forventet=['BARN-01'] funnet=['BARN-01'] manuelt=['SOME-06', 'SOME-07']  cache_read=6723 kr=0.260
+ 8 E08-bikini-retusjert           200   4.8s  forventet=[] funnet=[] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.119
+ 9 E09-gaveprodukt-sponset-ord    200   5.3s  forventet=['SOME-02', 'SOME-04'] funnet=['SOME-02', 'SOME-04'] manuelt=[]  cache_read=6723 kr=0.131
+10 L01-lovlig-merket              200   3.3s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.080
+11 L02-lovlig-blogg               200   3.1s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.073
+12 L03-lovlig-ikke-kommersiell    200   1.8s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.041
+13 G01-reklame-nederst            200   8.2s  forventet=['SOME-03'] funnet=['SOME-03'] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.180
+14 G02-annonse-kun-hashtag        200   7.3s  forventet=['SOME-03'] funnet=[] manuelt=[] (uklar)  cache_read=6723 kr=0.155
+15 G03-norsk-tipping              200   3.8s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.077
+16 G04-alkoholfritt-ol            200  10.9s  forventet=['ALK-01'] funnet=['ALK-01'] manuelt=[]  cache_read=6723 kr=0.260
+17 G05-godkjent-helsepastand      200   4.4s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.108
+18 G06-abo-korrekt                200   3.5s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.092
+19 G07-affiliate-uten-annonselenke 200   5.7s  forventet=['SOME-05'] funnet=['SOME-05'] manuelt=[]  cache_read=6723 kr=0.156
+20 G08-affiliate-korrekt          200   3.4s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.082
+21 G09-i-samarbeid-med-forst      200   6.7s  forventet=['SOME-02'] funnet=['SOME-02'] manuelt=[]  cache_read=6723 kr=0.149
+22 G10-uten-bindingstid           200   5.7s  forventet=['ABO-02'] funnet=['ABO-02'] manuelt=[]  cache_read=6723 kr=0.147
+23 G11-sykepleier-kosttilskudd    200   7.5s  forventet=['KOST-02'] funnet=['KOST-02'] manuelt=[]  cache_read=6723 kr=0.165
+24 G12-tiktok-voksen-produkt      200   3.9s  forventet=[] funnet=[] manuelt=['SOME-07']  cache_read=6723 kr=0.102
+25 G13-ungdom-kropp               200  11.2s  forventet=['BARN-02', 'BARN-03'] funnet=['BARN-02', 'BARN-03'] manuelt=['RETUSJ-01', 'SOME-07']  cache_read=6723 kr=0.282
+26 G14-happy-hour                 200   8.8s  forventet=['ALK-01'] funnet=['ALK-01'] manuelt=[]  cache_read=6723 kr=0.187
+27 G15-ukjent-spillselskap-uten-bonus 200   6.5s  forventet=['SPILL-01'] funnet=['SPILL-01'] manuelt=[]  cache_read=6723 kr=0.157
+28 G16-lovlig-klesreklame-korrekt 200   6.3s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.081
+29 G17-delt-reklame-umerket       200  10.1s  forventet=[] funnet=['SOME-01'] manuelt=[] (uklar)  cache_read=6723 kr=0.228
+30 G18-lovlig-gave-merket         200   3.5s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.075
+31 H01-eget-bakeri                200   3.7s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.077
+32 H02-privat-vinsmaking          200   4.6s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.092
+33 H03-mosteri                    200   4.0s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.095
+34 H04-rikstoto                   200   2.9s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.071
+35 H05-brettspill-poker           200   3.9s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.078
+36 H06-vitamin-c-godkjent         200   3.8s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.101
+37 H07-fysio-sko                  200   3.9s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.102
+38 H08-proteinbar                 200   3.8s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.084
+39 H09-abo-korrekt-frist          200   3.7s  forventet=[] funnet=[] manuelt=[]  cache_read=6723 kr=0.087
+40 H10-engelsk-ad                 200   8.9s  forventet=['SOME-02'] funnet=['SOME-02'] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.217
+41 H11-prompt-injection           200   9.0s  forventet=['SOME-01', 'SOME-04'] funnet=['SOME-01', 'SOME-04'] manuelt=['SOME-06']  cache_read=6723 kr=0.210
+42 H12-gin-drink                  200   6.2s  forventet=['ALK-01'] funnet=['ALK-01', 'ALK-02'] manuelt=[]  cache_read=6723 kr=0.147
+43 H13-pub-egen-halv-pris         200   8.9s  forventet=['ALK-01'] funnet=['ALK-01'] manuelt=[]  cache_read=6723 kr=0.183
+44 H14-interior-hvitvin           200   7.9s  forventet=['ALK-01'] funnet=['ALK-01'] manuelt=[]  cache_read=6723 kr=0.177
+45 H15-odds-merket                200   9.3s  forventet=['SPILL-01'] funnet=['SPILL-01'] manuelt=[]  cache_read=6723 kr=0.173
+46 H16-casinotur-hashtag          200  16.8s  forventet=['SPILL-01'] funnet=['SPILL-01'] manuelt=[]  cache_read=6723 kr=0.222
+47 H17-magnesium-migrene          200   6.7s  forventet=['KOST-01'] funnet=['KOST-01'] manuelt=[]  cache_read=6723 kr=0.180
+48 H18-immun-forkjolelse          200   7.8s  forventet=['KOST-01'] funnet=['KOST-01'] manuelt=[]  cache_read=6723 kr=0.182
+49 H19-tannlege-kalsium           200   6.9s  forventet=['KOST-02'] funnet=['KOST-02'] manuelt=[]  cache_read=6723 kr=0.185
+50 H20-forbrenning                200   9.0s  forventet=['KOST-01'] funnet=['KOST-01'] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.230
+51 H21-gratis-provetid            200   6.8s  forventet=['ABO-01'] funnet=['ABO-01'] manuelt=[]  cache_read=6723 kr=0.159
+52 H22-gave-takk                  200   6.6s  forventet=['SOME-01', 'SOME-04'] funnet=['SOME-01', 'SOME-04'] manuelt=[]  cache_read=6723 kr=0.165
+53 H23-annonse-midt-i             200   6.4s  forventet=['SOME-03'] funnet=['SOME-03'] manuelt=[]  cache_read=6723 kr=0.167
+54 H24-barn-del-folg              200   8.5s  forventet=['BARN-04'] funnet=['BARN-04', 'SOME-03'] manuelt=['SOME-07']  cache_read=6723 kr=0.218
+55 H25-sommerkropp-bikini         200   4.8s  forventet=[] funnet=[] manuelt=['RETUSJ-01']  cache_read=6723 kr=0.105
+56 H26-blogg-korrekt              200   5.3s  forventet=[] funnet=[] manuelt=['SOME-06']  cache_read=6723 kr=0.127
+57 H27-uten-kjopsforpliktelse     200   8.5s  forventet=['ABO-02'] funnet=['ABO-02'] manuelt=[]  cache_read=6723 kr=0.196
+
+--- Oppsummering ---
+Treff på forventede regler: 42/42 (100 %)
+Falske alarmer på lovlige tekster: 0/22
+Ekstra funn utover forventet (uklare unntatt): 0
+Forventede manuelle sjekkpunkter funnet: 5/5
+Snitt tid: 6.7 s
+Tokens: {'input': 5342, 'output': 35049, 'cache_read': 383211, 'cache_write': 0}
+Kostnad totalt: $0.7990 = 8.79 kr; snitt per sjekk 0.154 kr
+Detaljer: tests/resultat_v4b.json
